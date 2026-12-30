@@ -1,0 +1,38 @@
+name: Heartbeat (keep scheduled workflows active)
+
+# GitHub 会在公开仓库连续 60 天无活动后自动停用定时工作流。
+# 本工作流每月做一次极小的提交，保证 sync.yml 的日更不会停摆；不改动任何日历数据。
+on:
+  schedule:
+    # 每月 1 号 UTC 00:10 = 北京时间 08:10
+    - cron: '10 0 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-achievements-calendar
+  cancel-in-progress: false
+
+jobs:
+  heartbeat:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Monthly heartbeat commit
+        run: |
+          month=$(date -u +%Y-%m)
+          file=.github/heartbeat.json
+          printf '{"lastHeartbeat":"%s","note":"Monthly commit to keep scheduled workflows active (GitHub disables them after 60 days of repository inactivity). No calendar data is changed."}\n' "$month" > "$file"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$file"
+          if git diff --cached --quiet; then
+            echo "Heartbeat unchanged."
+            exit 0
+          fi
+          git commit -m "chore(heartbeat): $month keep scheduled workflows active"
+          git push
