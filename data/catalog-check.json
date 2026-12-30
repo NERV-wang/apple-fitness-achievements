@@ -1,0 +1,10 @@
+{
+  "catalogSource": "live",
+  "catalogCount": 98,
+  "localCount": 99,
+  "matchedCount": 98,
+  "unmatchedLocal": [
+    "TURKEY_TROT"
+  ],
+  "note": "标识级核对：官方目录为资源包清单，不含挑战规则；未命中不代表挑战不存在（含新增/地区限定/已下架）。"
+}
