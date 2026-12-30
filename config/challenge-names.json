@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "note": "中文名称采用 Apple 中国区官方新闻稿 / 健身 App 中文界面的既有译名，不自行翻译奖章名。未在本表覆盖的挑战保留英文原名并在 DESCRIPTION 附中文说明。实际显示名称以 iPhone「健身」App 内为准。",
+  "sources": {
+    "apple-newsroom-cn": "Apple 中国区新闻稿（apple.com.cn/newsroom）中出现的官方中文用语",
+    "apple-fitness-cn": "Apple 健身 App / Apple Watch 中文界面与活动公告的通行中文名称",
+    "unverified": "未找到可确证的 Apple 官方中文名，仅作中文说明，SUMMARY 保留英文原名"
+  },
+  "prefixes": {
+    "NEW_YEAR": { "zh": "迎新年完美圆环挑战", "source": "apple-newsroom-cn", "officialAlias": "「迎接新年」限量版奖章" },
+    "HEART_MONTH": { "zh": "心脏月挑战", "source": "apple-fitness-cn" },
+    "EARTH_DAY": { "zh": "世界地球日挑战", "source": "apple-newsroom-cn" },
+    "DANCE_DAY": { "zh": "国际舞蹈日挑战", "source": "apple-fitness-cn" },
+    "RUNNING_DAY": { "zh": "全球跑步日挑战", "source": "apple-fitness-cn" },
+    "YOGA_DAY": { "zh": "国际瑜伽日挑战", "source": "apple-newsroom-cn" },
+    "CHINA_FITNESS_DAY": { "zh": "全民健身日挑战", "source": "apple-newsroom-cn", "officialAlias": "Apple Watch 健身记录挑战，庆祝全民健身日" },
+    "NATIONAL_PARKS": { "zh": "国家公园挑战", "source": "apple-fitness-cn" },
+    "VETERANS_DAY": { "zh": "退伍军人节挑战", "source": "apple-fitness-cn" },
+    "MEDITATION_DAY": { "zh": "世界冥想日挑战", "source": "apple-fitness-cn" },
+    "MINDFUL_MONTH": { "zh": "世界心理健康日挑战", "source": "apple-fitness-cn" },
+    "CLOSE_YOUR_RINGS_DAY": { "zh": "全球合上圆环日", "source": "apple-fitness-cn" },
+    "WOMENS_DAY": { "zh": "国际妇女节挑战", "source": "apple-fitness-cn" },
+    "UNITY_MONTH": { "zh": "团结挑战", "source": "apple-fitness-cn" },
+    "LUNAR_NEW_YEAR": { "zh": "春节挑战", "source": "apple-fitness-cn" },
+    "JAPAN_HEALTH_DAY": { "zh": "日本体育节挑战", "source": "apple-fitness-cn" },
+    "RUSSIA_FITNESS_DAY": { "zh": "体育文化日挑战", "source": "apple-fitness-cn" },
+    "ENVIRONMENT_DAY": { "zh": "世界环境日挑战", "source": "apple-fitness-cn" },
+    "MOTHERS_DAY_US": { "zh": "母亲节挑战", "source": "apple-fitness-cn" },
+    "TURKEY_TROT": { "zh": "感恩节挑战", "source": "apple-fitness-cn" }
+  }
+}
