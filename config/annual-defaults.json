@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "note": "年度惯例挑战的默认日期。当 Apple / 源站尚未公布当年条目时，按历年惯例生成一条明确标注「预计 · 待 Apple 公告确认」的占位日程，用于提前提醒；一旦源站收录同一标识的真实条目，默认条目自动让位（不产生重复 UID 或重复日程）。默认条目不写入 data/challenges.json，以保持抓取数据纯净。",
+  "defaults": [
+    {
+      "identifierPrefix": "CLOSE_YOUR_RINGS_DAY",
+      "monthDay": "04-24",
+      "nameZh": "全球合上圆环日",
+      "nameEn": "Global Close Your Rings Day",
+      "descriptionZh": "预计 4 月 24 日当天合上全部三个健身圆环即可获得奖章（依据历年 4 月 24 日惯例推定，具体门槛以 Apple 公告与「健身」App 内提示为准）。",
+      "url": "https://projects.peterwunder.de/achievements/",
+      "yearWindow": 2
+    }
+  ]
+}
