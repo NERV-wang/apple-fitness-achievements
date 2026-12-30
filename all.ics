@@ -1,0 +1,2261 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NERV-wang//Apple Fitness Achievements Calendar 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Apple 健身限量版奖章 · 全量档案
+X-WR-CALDESC:收录全部有记录的 Apple Watch 限量版奖章挑战（
+ 含历史），仅作档案查阅。
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ach-20161124-10ec71d8@apple-fitness-achievements
+DTSTAMP:20161124T000000Z
+DTSTART;VALUE=DATE:20161124
+DTEND;VALUE=DATE:20161125
+SUMMARY:感恩节挑战（限量版奖章）
+DESCRIPTION:11 月 24 日感恩节，完成至少 5 公里（3.1 英里）
+ 的步行、跑步或轮椅训练即可获得特别成就奖章，并额
+ 外获得「信息」App 专用贴纸。可用 Apple Watch「体能训练
+ 」App 或任何把训练写入 iPhone「健康」的 App 记录。\n奖
+ 章英文名：Thanksgiving Day Challenge\n可获得日期：2016-11-24 ~ 
+ 2016-11-24（日历采用开区间，截止 2016-11-25 不含）\nApple Wa
+ tch 通知日：2016-11-21\n随奖章附赠信息贴纸：1 张\n英文原
+ 始说明：Earn this special achievement on Thanksgiving Day\, November 2
+ 4th\, when you complete a walk\, run or wheelchair workout of at least 5K 
+ (3.1 mi) in the Apple Watch Workout app\, or any app that records these wo
+ rkouts into the iPhone Health app. You’ll also earn a special Messages a
+ pp sticker!\n详情：https://projects.peterwunder.de/achievements/turkey_
+ trot/\n本日历由独立开源项目生成，与 Apple Inc. 无关联、
+ 未获其授权或认可。奖章模型、纹理与贴纸版权归 Apple I
+ nc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/turkey_trot/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20170108-217df213@apple-fitness-achievements
+DTSTAMP:20170108T000000Z
+DTSTART;VALUE=DATE:20170108
+DTEND;VALUE=DATE:20170130
+SUMMARY:迎新年完美圆环挑战（限量版奖章）
+DESCRIPTION:在一月内任选一个完整周（周一至周日），每天
+ 合上全部三个健身圆环即可获得特别成就奖章，并会额
+ 外获得「信息」App 专用贴纸。\nApple 官方中文名称：「
+ 迎接新年」限量版奖章\n奖章英文名：Ring in the New Year Cha
+ llenge\n可获得日期：2017-01-08 ~ 2017-01-29（日历采用开区间
+ ，截止 2017-01-30 不含）\nApple Watch 通知日：2016-12-28\n随奖
+ 章附赠信息贴纸：9 张\n英文原始说明：Earn this special achi
+ evement when you close all three Activity rings each day for any full week
+ \, Monday through Sunday\, in January. You’ll also earn special stickers
+  in the Messages app.\n详情：https://projects.peterwunder.de/achievemen
+ ts/new_year_2017/\n本日历由独立开源项目生成，与 Apple Inc. 
+ 无关联、未获其授权或认可。奖章模型、纹理与贴纸版
+ 权归 Apple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/new_year_2017/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20170422-4258bb84@apple-fitness-achievements
+DTSTAMP:20170422T000000Z
+DTSTART;VALUE=DATE:20170422
+DTEND;VALUE=DATE:20170423
+SUMMARY:世界地球日挑战（限量版奖章）
+DESCRIPTION:4 月 22 日世界地球日，到户外完成 30 分钟或以
+ 上的步行、跑步、骑行、轮椅或游泳训练即可获得奖章
+ 。可用「体能训练」App 或任何把训练写入「健康」的第
+ 三方 App 记录，并会额外获得「信息」App 专用贴纸。\n奖
+ 章英文名：Earth Day Challenge\n可获得日期：2017-04-22 ~ 2017-04
+ -22（日历采用开区间，截止 2017-04-23 不含）\nApple Watch 通
+ 知日：2017-04-21\n随奖章附赠信息贴纸：3 张\n英文原始说
+ 明：Get outside and celebrate Earth Day on April 22 and earn this award.
+  Go for a walk\, run\, cycle\, wheelchair\, or swim workout of 30 minutes 
+ or more in the Workout app or in any third party app that writes these wor
+ kouts to Health. You will also earn special stickers for Messages.\n详情
+ ：https://projects.peterwunder.de/achievements/earth_day_2017/\n本日历
+ 由独立开源项目生成，与 Apple Inc. 无关联、未获其授权
+ 或认可。奖章模型、纹理与贴纸版权归 Apple Inc. 所有；
+ 本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/earth_day_2017/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20170514-b39bc1d5@apple-fitness-achievements
+DTSTAMP:20170514T000000Z
+DTSTART;VALUE=DATE:20170514
+DTEND;VALUE=DATE:20170515
+SUMMARY:母亲节挑战（限量版奖章）
+DESCRIPTION:母亲节当天完成 1 英里或以上的步行、跑步或轮
+ 椅训练即可获得玫瑰奖章与「信息」App 专用贴纸。可用
+ 「体能训练」App 或任何把训练写入「健康」的第三方 App
+  记录。\n奖章英文名：Mother’s Day Challenge\n可获得日期：
+ 2017-05-14 ~ 2017-05-14（日历采用开区间，截止 2017-05-15 不含
+ ）\nApple Watch 通知日：2017-05-13\n随奖章附赠信息贴纸：1 
+ 张\n英文原始说明：Earn this rose badge and a special Messages stic
+ ker on Mother’s Day. Just do a walk\, run\, or wheelchair workout of a m
+ ile or more in the Workout app or in any third party app that writes these
+  workouts to Health.\n详情：https://projects.peterwunder.de/achievement
+ s/mothers_day_us_2017/\n本日历由独立开源项目生成，与 Apple I
+ nc. 无关联、未获其授权或认可。奖章模型、纹理与贴纸
+ 版权归 Apple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/mothers_day_us_2017/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20170715-9fbc7a4e@apple-fitness-achievements
+DTSTAMP:20170715T000000Z
+DTSTART;VALUE=DATE:20170715
+DTEND;VALUE=DATE:20170716
+SUMMARY:国家公园挑战（限量版奖章）
+DESCRIPTION:2017 年 7 月 15 日，完成 3.5 英里（5.6 公里）的步
+ 行、跑步或轮椅训练即可获得国家公园奖章与贴纸。该
+ 距离对应黄石国家公园 Old Faithful 至 Mallard Lake 徒步路线
+ ，可用任何把训练写入「健康」的 App 记录。\n奖章英文
+ 名：National Parks Challenge\n可获得日期：2017-07-15 ~ 2017-07-15
+ （日历采用开区间，截止 2017-07-16 不含）\nApple Watch 通知
+ 日：2017-07-14\n随奖章附赠信息贴纸：4 张\n英文原始说明
+ ：Earn an award and stickers inspired by national parks. On July 15\, 201
+ 7\, do a walk\, run\, or wheelchair workout of 3.5 miles (5.6K). This dist
+ ance matches the Old Faithful to Mallard Lake hike in the iconic Yellowsto
+ ne National Park. Use any app that adds workouts to Health.\n详情：http
+ s://projects.peterwunder.de/achievements/national_parks_2017/\n本日历
+ 由独立开源项目生成，与 Apple Inc. 无关联、未获其授权
+ 或认可。奖章模型、纹理与贴纸版权归 Apple Inc. 所有；
+ 本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/national_parks_2017/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20171111-e31650ed@apple-fitness-achievements
+DTSTAMP:20171111T000000Z
+DTSTART;VALUE=DATE:20171111
+DTEND;VALUE=DATE:20171112
+SUMMARY:退伍军人节挑战（限量版奖章）
+DESCRIPTION:11 月 11 日退伍军人节，完成任意 11 分钟或以上
+ 的体能训练即可获得特别奖章。可用「体能训练」App 或
+ 任何把训练写入「健康」的 App 记录。\n奖章英文名：Vete
+ rans Day Challenge\n可获得日期：2017-11-11 ~ 2017-11-11（日历采
+ 用开区间，截止 2017-11-12 不含）\nApple Watch 通知日：2017-1
+ 1-10\n随奖章附赠信息贴纸：1 张\n英文原始说明：Earn this 
+ special award on November 11th by doing any workout for 11 minutes or more
+ . Record your time with the Workout app or any app that adds workouts to H
+ ealth.\n详情：https://projects.peterwunder.de/achievements/veterans_day
+ _2017/\n本日历由独立开源项目生成，与 Apple Inc. 无关联、
+ 未获其授权或认可。奖章模型、纹理与贴纸版权归 Apple I
+ nc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/veterans_day_2017/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20171123-0f94332b@apple-fitness-achievements
+DTSTAMP:20171123T000000Z
+DTSTART;VALUE=DATE:20171123
+DTEND;VALUE=DATE:20171124
+SUMMARY:感恩节挑战（限量版奖章）
+DESCRIPTION:11 月 23 日，完成至少 5 公里（3.1 英里）的步行
+ 、跑步或轮椅训练即可获得特别奖章。可用「体能训练
+ 」App 或任何把训练写入「健康」的 App 记录距离。\n奖章
+ 英文名：Thanksgiving Day Challenge\n可获得日期：2017-11-23 ~ 201
+ 7-11-23（日历采用开区间，截止 2017-11-24 不含）\nApple Watch
+  通知日：2017-11-22\n随奖章附赠信息贴纸：1 张\n英文原始
+ 说明：On November 23rd\, earn this special award by doing a walk\, run\
+ , or wheelchair workout of at least 5K (3.1 mi). Record your distance with
+  the Workout app or any app that adds workouts to Health.\n详情：https:
+ //projects.peterwunder.de/achievements/turkey_trot_2017/\n本日历由独
+ 立开源项目生成，与 Apple Inc. 无关联、未获其授权或认
+ 可。奖章模型、纹理与贴纸版权归 Apple Inc. 所有；本项
+ 目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/turkey_trot_2017/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20180107-0afdfddd@apple-fitness-achievements
+DTSTAMP:20180107T000000Z
+DTSTART;VALUE=DATE:20180107
+DTEND;VALUE=DATE:20180201
+SUMMARY:迎新年完美圆环挑战（限量版奖章）
+DESCRIPTION:在一月内连续 7 天合上全部三个健身圆环，即可
+ 获得「迎接新年」限量版奖章。\nApple 官方中文名称：「
+ 迎接新年」限量版奖章\n奖章英文名：Ring in the New Year Cha
+ llenge\n可获得日期：2018-01-07 ~ 2018-01-31（日历采用开区间
+ ，截止 2018-02-01 不含）\nApple Watch 通知日：2017-12-28\n随奖
+ 章附赠信息贴纸：1 张\n英文原始说明：Start 2018 strong! In 
+ January\, earn this award by closing all three of your Activity rings for 
+ seven days in a row.\n详情：https://projects.peterwunder.de/achievement
+ s/new_year_2018/\n本日历由独立开源项目生成，与 Apple Inc. 
+ 无关联、未获其授权或认可。奖章模型、纹理与贴纸版
+ 权归 Apple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/new_year_2018/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20180214-965c28cf@apple-fitness-achievements
+DTSTAMP:20180214T000000Z
+DTSTART;VALUE=DATE:20180214
+DTEND;VALUE=DATE:20180215
+SUMMARY:心脏月挑战（限量版奖章）
+DESCRIPTION:2 月 8 日至 2 月 14 日连续 7 天合上锻炼圆环，即
+ 可获得心脏月挑战奖章。\n奖章英文名：Heart Month Challenge
+ \n可获得日期：2018-02-14 ~ 2018-02-14（日历采用开区间，截
+ 止 2018-02-15 不含）\nApple Watch 通知日：2018-02-07\n随奖章附
+ 赠信息贴纸：3 张\n英文原始说明：Do something good for your h
+ eart and earn an award. Close your Exercise ring seven days in a row\, sta
+ rting February 8 and ending February 14.\n详情：https://projects.peterw
+ under.de/achievements/heart_month_2018/\n本日历由独立开源项目生
+ 成，与 Apple Inc. 无关联、未获其授权或认可。奖章模型
+ 、纹理与贴纸版权归 Apple Inc. 所有；本项目不收录任何
+ 奖章图片。
+URL:https://projects.peterwunder.de/achievements/heart_month_2018/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20180308-6dce4f55@apple-fitness-achievements
+DTSTAMP:20180308T000000Z
+DTSTART;VALUE=DATE:20180308
+DTEND;VALUE=DATE:20180309
+SUMMARY:国际妇女节挑战（限量版奖章）
+DESCRIPTION:3 月 8 日国际妇女节，把活动圆环（Move）完成到
+ 目标的两倍即可获得奖章。\n奖章英文名：International Wome
+ n’s Day Challenge\n可获得日期：2018-03-08 ~ 2018-03-08（日历采
+ 用开区间，截止 2018-03-09 不含）\nApple Watch 通知日：2018-0
+ 3-07\n随奖章附赠信息贴纸：3 张\n英文原始说明：On March 8
+ \, celebrate women around the world and get this award by doubling your Mo
+ ve ring.\n详情：https://projects.peterwunder.de/achievements/womens_day
+ _2018/\n本日历由独立开源项目生成，与 Apple Inc. 无关联、
+ 未获其授权或认可。奖章模型、纹理与贴纸版权归 Apple I
+ nc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/womens_day_2018/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20180422-65322cec@apple-fitness-achievements
+DTSTAMP:20180422T000000Z
+DTSTART;VALUE=DATE:20180422
+DTEND;VALUE=DATE:20180423
+SUMMARY:世界地球日挑战（限量版奖章）
+DESCRIPTION:4 月 22 日世界地球日，到户外完成任意 30 分钟
+ 或以上的体能训练即可获得奖章。可用「体能训练」App 
+ 或任何把训练写入「健康」的 App 记录。\n奖章英文名：E
+ arth Day Challenge\n可获得日期：2018-04-22 ~ 2018-04-22（日历采
+ 用开区间，截止 2018-04-23 不含）\nApple Watch 通知日：2018-0
+ 4-21\n随奖章附赠信息贴纸：3 张\n英文原始说明：On April 2
+ 2\, get outside\, celebrate the planet\, and earn this award by doing any 
+ workout for 30 minutes or more. Record your time with the Workout app or a
+ ny app that adds workouts to Health.\n详情：https://projects.peterwunde
+ r.de/achievements/earth_day_2018/\n本日历由独立开源项目生成，
+ 与 Apple Inc. 无关联、未获其授权或认可。奖章模型、纹
+ 理与贴纸版权归 Apple Inc. 所有；本项目不收录任何奖章
+ 图片。
+URL:https://projects.peterwunder.de/achievements/earth_day_2018/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20180808-533f89e6@apple-fitness-achievements
+DTSTAMP:20180808T000000Z
+DTSTART;VALUE=DATE:20180808
+DTEND;VALUE=DATE:20180809
+SUMMARY:全民健身日挑战（限量版奖章）
+DESCRIPTION:8 月 8 日全民健身日，完成任意 30 分钟或以上的
+ 体能训练即可获得特别奖章。可用「体能训练」App 或任
+ 何把训练写入「健康」的 App 记录。\nApple 官方中文名称
+ ：Apple Watch 健身记录挑战，庆祝全民健身日\n奖章英文名
+ ：National Fitness Day Challenge\n可获得日期：2018-08-08 ~ 2018-08-
+ 08（日历采用开区间，截止 2018-08-09 不含）\nApple Watch 通
+ 知日：2018-08-07\n随奖章附赠信息贴纸：3 张\n英文原始说
+ 明：On August 8\, earn this special award by doing any workout for at le
+ ast 30 minutes. Record your time in the Workout app or any app that adds w
+ orkouts to Health.\n详情：https://projects.peterwunder.de/achievements/
+ china_fitness_day_2018/\n本日历由独立开源项目生成，与 Apple 
+ Inc. 无关联、未获其授权或认可。奖章模型、纹理与贴纸
+ 版权归 Apple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/china_fitness_day_2018/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20180901-14f255a7@apple-fitness-achievements
+DTSTAMP:20180901T000000Z
+DTSTART;VALUE=DATE:20180901
+DTEND;VALUE=DATE:20180902
+SUMMARY:国家公园挑战（限量版奖章）
+DESCRIPTION:9 月 1 日，完成 50 分钟或以上的徒步、步行、跑
+ 步或轮椅训练即可获得奖章（纪念红杉国家公园 50 周年
+ ）。可用「体能训练」App 或任何把训练写入「健康」的 
+ App 记录。\n奖章英文名：National Parks Challenge\n可获得日期
+ ：2018-09-01 ~ 2018-09-01（日历采用开区间，截止 2018-09-02 不
+ 含）\nApple Watch 通知日：2018-08-31\n随奖章附赠信息贴纸：
+ 2 张\n英文原始说明：On September 1\, celebrate national parks arou
+ nd the world and earn an award inspired by Redwood National Park’s 50th 
+ anniversary. Do a hike\, walk\, run\, or wheelchair workout of 50 minutes 
+ or more. Record your time in the Workout app or any app that adds workouts
+  to Health.\n详情：https://projects.peterwunder.de/achievements/nationa
+ l_parks_2018/\n本日历由独立开源项目生成，与 Apple Inc. 无
+ 关联、未获其授权或认可。奖章模型、纹理与贴纸版权
+ 归 Apple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/national_parks_2018/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20181111-23f3ff26@apple-fitness-achievements
+DTSTAMP:20181111T000000Z
+DTSTART;VALUE=DATE:20181111
+DTEND;VALUE=DATE:20181112
+SUMMARY:退伍军人节挑战（限量版奖章）
+DESCRIPTION:11 月 11 日退伍军人节，完成任意 11 分钟或以上
+ 的体能训练即可获得特别奖章。可用「体能训练」App 或
+ 任何把训练写入「健康」的 App 记录。\n奖章英文名：Vete
+ rans Day Challenge\n可获得日期：2018-11-11 ~ 2018-11-11（日历采
+ 用开区间，截止 2018-11-12 不含）\nApple Watch 通知日：2018-1
+ 1-08\n随奖章附赠信息贴纸：1 张\n英文原始说明：Earn this 
+ special award on November 11th by doing any workout for 11 minutes or more
+ . Record your time with the Workout app or any app that adds workouts to H
+ ealth.\n详情：https://projects.peterwunder.de/achievements/veterans_day
+ _2018/\n本日历由独立开源项目生成，与 Apple Inc. 无关联、
+ 未获其授权或认可。奖章模型、纹理与贴纸版权归 Apple I
+ nc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/veterans_day_2018/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20190214-9f3a1534@apple-fitness-achievements
+DTSTAMP:20190214T000000Z
+DTSTART;VALUE=DATE:20190214
+DTEND;VALUE=DATE:20190215
+SUMMARY:心脏月挑战（限量版奖章）
+DESCRIPTION:2 月 8 日至 2 月 14 日连续 7 天合上锻炼圆环，即
+ 可获得心脏月挑战奖章。\n奖章英文名：Heart Month Challenge
+ \n可获得日期：2019-02-14 ~ 2019-02-14（日历采用开区间，截
+ 止 2019-02-15 不含）\nApple Watch 通知日：2019-02-07\n随奖章附
+ 赠信息贴纸：3 张\n英文原始说明：Earning this award takes hea
+ rt! Close your Exercise ring seven days in a row starting February 8 and e
+ nding February 14.\n详情：https://projects.peterwunder.de/achievements/
+ heart_month_2019/\n本日历由独立开源项目生成，与 Apple Inc. 
+ 无关联、未获其授权或认可。奖章模型、纹理与贴纸版
+ 权归 Apple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/heart_month_2019/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20190308-0c330035@apple-fitness-achievements
+DTSTAMP:20190308T000000Z
+DTSTART;VALUE=DATE:20190308
+DTEND;VALUE=DATE:20190309
+SUMMARY:国际妇女节挑战（限量版奖章）
+DESCRIPTION:3 月 8 日国际妇女节，完成 1 英里（1.6 公里）或
+ 以上的步行、跑步或轮椅训练即可获得奖章。可用「体
+ 能训练」App 或任何把训练写入「健康」的 App 记录距离
+ 。\n奖章英文名：International Women’s Day Challenge\n可获得日
+ 期：2019-03-08 ~ 2019-03-08（日历采用开区间，截止 2019-03-09 
+ 不含）\nApple Watch 通知日：2019-03-07\n随奖章附赠信息贴纸
+ ：4 张\n英文原始说明：On March 8\, celebrate women all over the w
+ orld and earn this award by doing a walk\, run\, or wheelchair workout of 
+ a mile (1.6K) or more. Record your distance in the Workout app or any app 
+ that adds workouts to Health.\n详情：https://projects.peterwunder.de/ac
+ hievements/womens_day_2019/\n本日历由独立开源项目生成，与 Ap
+ ple Inc. 无关联、未获其授权或认可。奖章模型、纹理与
+ 贴纸版权归 Apple Inc. 所有；本项目不收录任何奖章图片
+ 。
+URL:https://projects.peterwunder.de/achievements/womens_day_2019/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20190422-46c3088a@apple-fitness-achievements
+DTSTAMP:20190422T000000Z
+DTSTART;VALUE=DATE:20190422
+DTEND;VALUE=DATE:20190423
+SUMMARY:世界地球日挑战（限量版奖章）
+DESCRIPTION:4 月 22 日世界地球日，到户外完成任意 30 分钟
+ 或以上的体能训练即可获得奖章。可用「体能训练」App 
+ 或任何把训练写入「健康」的 App 记录。\n奖章英文名：E
+ arth Day Challenge\n可获得日期：2019-04-22 ~ 2019-04-22（日历采
+ 用开区间，截止 2019-04-23 不含）\nApple Watch 通知日：2019-0
+ 4-21\n随奖章附赠信息贴纸：3 张\n英文原始说明：On April 2
+ 2\, get outside\, celebrate the planet\, and earn this award by doing any 
+ workout for 30 minutes or more. Record your time with the Workout app or a
+ ny app that adds workouts to Health.\n详情：https://projects.peterwunde
+ r.de/achievements/earth_day_2019/\n本日历由独立开源项目生成，
+ 与 Apple Inc. 无关联、未获其授权或认可。奖章模型、纹
+ 理与贴纸版权归 Apple Inc. 所有；本项目不收录任何奖章
+ 图片。
+URL:https://projects.peterwunder.de/achievements/earth_day_2019/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20190621-0f95c1fa@apple-fitness-achievements
+DTSTAMP:20190621T000000Z
+DTSTART;VALUE=DATE:20190621
+DTEND;VALUE=DATE:20190622
+SUMMARY:国际瑜伽日挑战（限量版奖章）
+DESCRIPTION:6 月 21 日国际瑜伽日，完成 15 分钟或以上的瑜
+ 伽训练即可获得奖章。可用任何把瑜伽训练写入「健康
+ 」的 App 记录。\n奖章英文名：Yoga Day Challenge\n可获得日
+ 期：2019-06-21 ~ 2019-06-21（日历采用开区间，截止 2019-06-22 
+ 不含）\nApple Watch 通知日：2019-06-20\n随奖章附赠信息贴纸
+ ：4 张\n英文原始说明：On June 21\, celebrate the International Da
+ y of Yoga by earning this award with a yoga workout of 15 minutes or more.
+  Record your time with any app that adds yoga workouts to Health.\n详情
+ ：https://projects.peterwunder.de/achievements/yoga_day_2019/\n本日历
+ 由独立开源项目生成，与 Apple Inc. 无关联、未获其授权
+ 或认可。奖章模型、纹理与贴纸版权归 Apple Inc. 所有；
+ 本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/yoga_day_2019/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20190808-9c73783d@apple-fitness-achievements
+DTSTAMP:20190808T000000Z
+DTSTART;VALUE=DATE:20190808
+DTEND;VALUE=DATE:20190809
+SUMMARY:全民健身日挑战（限量版奖章）
+DESCRIPTION:8 月 8 日全民健身日，完成任意 30 分钟或以上的
+ 体能训练即可获得特别奖章。可用「体能训练」App 或任
+ 何把训练写入「健康」的 App 记录。\nApple 官方中文名称
+ ：Apple Watch 健身记录挑战，庆祝全民健身日\n奖章英文名
+ ：National Fitness Day Challenge\n可获得日期：2019-08-08 ~ 2019-08-
+ 08（日历采用开区间，截止 2019-08-09 不含）\nApple Watch 通
+ 知日：2019-08-07\n随奖章附赠信息贴纸：4 张\n英文原始说
+ 明：On August 8\, earn this special award by doing any workout for at le
+ ast 30 minutes. Record your time in the Workout app or any app that adds w
+ orkouts to Health.\n详情：https://projects.peterwunder.de/achievements/
+ china_fitness_day_2019/\n本日历由独立开源项目生成，与 Apple 
+ Inc. 无关联、未获其授权或认可。奖章模型、纹理与贴纸
+ 版权归 Apple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/china_fitness_day_2019/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20190825-cc07c69b@apple-fitness-achievements
+DTSTAMP:20190825T000000Z
+DTSTART;VALUE=DATE:20190825
+DTEND;VALUE=DATE:20190826
+SUMMARY:国家公园挑战（限量版奖章）
+DESCRIPTION:8 月 25 日，完成 3 英里（4.8 公里）或以上的徒
+ 步、步行、轮椅或跑步训练即可获得奖章（纪念大峡谷
+ 国家公园 100 周年，距离为 South Kaibab Trail 至 Cedar Ridge 往
+ 返）。可用任何把训练写入「健康」的 App 记录。\n奖章
+ 英文名：National Parks Challenge\n可获得日期：2019-08-25 ~ 2019-
+ 08-25（日历采用开区间，截止 2019-08-26 不含）\nApple Watch 
+ 通知日：2019-08-24\n随奖章附赠信息贴纸：4 张\n英文原始
+ 说明：This challenge celebrates national parks worldwide and the 100th 
+ anniversary of Grand Canyon National Park. Earn your award on August 25 by
+  recording a hike\, walk\, roll\, or run of at least three miles (4.8K) - 
+ the distance of the South Kaibab Trail to Cedar Ridge and back - with any 
+ app that adds workouts to Health.\n详情：https://projects.peterwunder.d
+ e/achievements/national_parks_2019/\n本日历由独立开源项目生成
+ ，与 Apple Inc. 无关联、未获其授权或认可。奖章模型、
+ 纹理与贴纸版权归 Apple Inc. 所有；本项目不收录任何奖
+ 章图片。
+URL:https://projects.peterwunder.de/achievements/national_parks_2019/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20191014-bd7b189a@apple-fitness-achievements
+DTSTAMP:20191014T000000Z
+DTSTART;VALUE=DATE:20191014
+DTEND;VALUE=DATE:20191015
+SUMMARY:日本体育节挑战（限量版奖章）
+DESCRIPTION:10 月 14 日日本体育节，完成任意 30 分钟或以上
+ 的体能训练即可获得特别奖章。可用「体能训练」App 或
+ 任何把训练写入「健康」的 App 记录。\n奖章英文名：Heal
+ th and Sports Day Challenge\n可获得日期：2019-10-14 ~ 2019-10-14（
+ 日历采用开区间，截止 2019-10-15 不含）\nApple Watch 通知日
+ ：2019-10-13\n随奖章附赠信息贴纸：3 张\n英文原始说明：O
+ n October 14\, earn this special award by doing any workout for at least 3
+ 0 minutes. Record your time in the Workout app or any app that adds workou
+ ts to Health.\n详情：https://projects.peterwunder.de/achievements/japan
+ _health_day_2019/\n本日历由独立开源项目生成，与 Apple Inc. 
+ 无关联、未获其授权或认可。奖章模型、纹理与贴纸版
+ 权归 Apple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/japan_health_day_2019/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20191111-6ff4cc6a@apple-fitness-achievements
+DTSTAMP:20191111T000000Z
+DTSTART;VALUE=DATE:20191111
+DTEND;VALUE=DATE:20191112
+SUMMARY:退伍军人节挑战（限量版奖章）
+DESCRIPTION:11 月 11 日退伍军人节，完成任意 11 分钟或以上
+ 的体能训练即可获得特别奖章。可用「体能训练」App 或
+ 任何把训练写入「健康」的 App 记录。\n奖章英文名：Vete
+ rans Day Challenge\n可获得日期：2019-11-11 ~ 2019-11-11（日历采
+ 用开区间，截止 2019-11-12 不含）\nApple Watch 通知日：2019-1
+ 1-10\n随奖章附赠信息贴纸：1 张\n英文原始说明：Earn this 
+ special award on November 11th by doing any workout for 11 minutes or more
+ . Record your time with the Workout app or any app that adds workouts to H
+ ealth.\n详情：https://projects.peterwunder.de/achievements/veterans_day
+ _2019/\n本日历由独立开源项目生成，与 Apple Inc. 无关联、
+ 未获其授权或认可。奖章模型、纹理与贴纸版权归 Apple I
+ nc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/veterans_day_2019/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20191128-086be527@apple-fitness-achievements
+DTSTAMP:20191128T000000Z
+DTSTART;VALUE=DATE:20191128
+DTEND;VALUE=DATE:20191129
+SUMMARY:感恩节挑战（限量版奖章）
+DESCRIPTION:11 月 28 日，完成至少 5 公里（3.1 英里）的步行
+ 、跑步或轮椅训练即可获得特别奖章。可用「体能训练
+ 」App 或任何把训练写入「健康」的 App 记录距离。\n奖章
+ 英文名：Thanksgiving Day Challenge\n可获得日期：2019-11-28 ~ 201
+ 9-11-28（日历采用开区间，截止 2019-11-29 不含）\nApple Watch
+  通知日：2019-11-27\n随奖章附赠信息贴纸：2 张\n英文原始
+ 说明：On November 28\, earn this special award by doing any walk\, run\
+ , or wheelchair workout of at least 5K (3.1 mi). Record your distance with
+  the Workout app or any app that adds workouts to Health.\n详情：https:
+ //projects.peterwunder.de/achievements/turkey_trot_2019/\n本日历由独
+ 立开源项目生成，与 Apple Inc. 无关联、未获其授权或认
+ 可。奖章模型、纹理与贴纸版权归 Apple Inc. 所有；本项
+ 目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/turkey_trot_2019/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20200107-b33dd841@apple-fitness-achievements
+DTSTAMP:20200107T000000Z
+DTSTART;VALUE=DATE:20200107
+DTEND;VALUE=DATE:20200201
+SUMMARY:迎新年完美圆环挑战（限量版奖章）
+DESCRIPTION:在一月内连续 7 天合上全部三个健身圆环，即可
+ 获得「迎接新年」限量版奖章。\nApple 官方中文名称：「
+ 迎接新年」限量版奖章\n奖章英文名：Ring in the New Year Cha
+ llenge\n可获得日期：2020-01-07 ~ 2020-01-31（日历采用开区间
+ ，截止 2020-02-01 不含）\nApple Watch 通知日：2019-12-28\n随奖
+ 章附赠信息贴纸：5 张\n英文原始说明：Make a resolution to m
+ ove in 2020! This January\, earn this award by closing all three rings for
+  seven days in a row.\n详情：https://projects.peterwunder.de/achievemen
+ ts/new_year_2020/\n本日历由独立开源项目生成，与 Apple Inc. 
+ 无关联、未获其授权或认可。奖章模型、纹理与贴纸版
+ 权归 Apple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/new_year_2020/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20200214-f9840a7b@apple-fitness-achievements
+DTSTAMP:20200214T000000Z
+DTSTART;VALUE=DATE:20200214
+DTEND;VALUE=DATE:20200215
+SUMMARY:心脏月挑战（限量版奖章）
+DESCRIPTION:2 月 8 日至 2 月 14 日连续 7 天合上锻炼圆环，即
+ 可获得心脏月挑战奖章。\n奖章英文名：Heart Month Challenge
+ \n可获得日期：2020-02-14 ~ 2020-02-14（日历采用开区间，截
+ 止 2020-02-15 不含）\nApple Watch 通知日：2020-02-07\n随奖章附
+ 赠信息贴纸：3 张\n英文原始说明：Put your heart into earning 
+ this award! Close your Exercise ring for seven days in a row starting Febr
+ uary 8 and ending February 14.\n详情：https://projects.peterwunder.de/a
+ chievements/heart_month_2020/\n本日历由独立开源项目生成，与 
+ Apple Inc. 无关联、未获其授权或认可。奖章模型、纹理与
+ 贴纸版权归 Apple Inc. 所有；本项目不收录任何奖章图片
+ 。
+URL:https://projects.peterwunder.de/achievements/heart_month_2020/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20200308-b933731c@apple-fitness-achievements
+DTSTAMP:20200308T000000Z
+DTSTART;VALUE=DATE:20200308
+DTEND;VALUE=DATE:20200309
+SUMMARY:国际妇女节挑战（限量版奖章）
+DESCRIPTION:3 月 8 日国际妇女节，完成 20 分钟或以上的步行
+ 、跑步或轮椅训练即可获得奖章。可用「体能训练」App 
+ 或任何把训练写入「健康」的 App 记录。\n奖章英文名：I
+ nternational Women’s Day Challenge\n可获得日期：2020-03-08 ~ 2020-
+ 03-08（日历采用开区间，截止 2020-03-09 不含）\nApple Watch 
+ 通知日：2020-03-07\n随奖章附赠信息贴纸：3 张\n英文原始
+ 说明：Let’s celebrate women everywhere on March 8\, 2020! Earn this a
+ ward by doing a walk\, run\, or wheelchair workout of 20 minutes or more. 
+ Record your time with the Workout app or any app that adds workouts to Hea
+ lth.\n详情：https://projects.peterwunder.de/achievements/womens_day_202
+ 0/\n本日历由独立开源项目生成，与 Apple Inc. 无关联、未
+ 获其授权或认可。奖章模型、纹理与贴纸版权归 Apple Inc.
+  所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/womens_day_2020/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20200605-eca8c256@apple-fitness-achievements
+DTSTAMP:20200605T000000Z
+DTSTART;VALUE=DATE:20200605
+DTEND;VALUE=DATE:20200606
+SUMMARY:世界环境日挑战（限量版奖章）
+DESCRIPTION:6 月 5 日世界环境日，当天在 12 个小时里每小时
+ 起身活动至少 1 分钟、合上站立圆环即可获得奖章。\n奖
+ 章英文名：World Environment Day Challenge\n可获得日期：2020-06-
+ 05 ~ 2020-06-05（日历采用开区间，截止 2020-06-06 不含）\nApp
+ le Watch 通知日：2020-06-04\n随奖章附赠信息贴纸：3 张\n英
+ 文原始说明：Recognize World Environment Day this Friday. Close your 
+ Stand ring on June 5 and earn this award by getting up and moving around f
+ or at least one minute during 12 hours that day.\n详情：https://project
+ s.peterwunder.de/achievements/environment_day_2020/\n本日历由独立开
+ 源项目生成，与 Apple Inc. 无关联、未获其授权或认可。
+ 奖章模型、纹理与贴纸版权归 Apple Inc. 所有；本项目不
+ 收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/environment_day_2020/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20200621-cee90ff9@apple-fitness-achievements
+DTSTAMP:20200621T000000Z
+DTSTART;VALUE=DATE:20200621
+DTEND;VALUE=DATE:20200622
+SUMMARY:国际瑜伽日挑战（限量版奖章）
+DESCRIPTION:6 月 21 日国际瑜伽日，完成至少 20 分钟的瑜伽
+ 训练即可获得奖章。可用任何把训练写入「健康」的 App 
+ 记录。\n奖章英文名：Yoga Day Challenge\n可获得日期：2020-06
+ -21 ~ 2020-06-21（日历采用开区间，截止 2020-06-22 不含）\nAp
+ ple Watch 通知日：2020-06-20\n随奖章附赠信息贴纸：3 张\n英
+ 文原始说明：Celebrate International Day of Yoga and earn this award 
+ on June 21 by doing a yoga workout of at least 20 minutes. Record your tim
+ e with any app that adds workouts to Health.\n详情：https://projects.pe
+ terwunder.de/achievements/yoga_day_2020/\n本日历由独立开源项目
+ 生成，与 Apple Inc. 无关联、未获其授权或认可。奖章模
+ 型、纹理与贴纸版权归 Apple Inc. 所有；本项目不收录任
+ 何奖章图片。
+URL:https://projects.peterwunder.de/achievements/yoga_day_2020/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20200808-03bb4256@apple-fitness-achievements
+DTSTAMP:20200808T000000Z
+DTSTART;VALUE=DATE:20200808
+DTEND;VALUE=DATE:20200809
+SUMMARY:全民健身日挑战（限量版奖章）
+DESCRIPTION:8 月 8 日全民健身日，完成任意 30 分钟或以上的
+ 体能训练即可获得特别奖章。可用「体能训练」App 或任
+ 何把训练写入「健康」的 App 记录。\nApple 官方中文名称
+ ：Apple Watch 健身记录挑战，庆祝全民健身日\n奖章英文名
+ ：National Fitness Day Challenge\n可获得日期：2020-08-08 ~ 2020-08-
+ 08（日历采用开区间，截止 2020-08-09 不含）\nApple Watch 通
+ 知日：2020-08-07\n随奖章附赠信息贴纸：4 张\n英文原始说
+ 明：August 8 is a great day to celebrate fitness. Earn this special awar
+ d by doing any workout for at least 30 minutes on National Fitness Day. Re
+ cord your time in the Workout app or any app that adds workouts to Health.
+ \n详情：https://projects.peterwunder.de/achievements/china_fitness_day_
+ 2020/\n本日历由独立开源项目生成，与 Apple Inc. 无关联、
+ 未获其授权或认可。奖章模型、纹理与贴纸版权归 Apple I
+ nc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/china_fitness_day_2020/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20200830-8c80f2ee@apple-fitness-achievements
+DTSTAMP:20200830T000000Z
+DTSTART;VALUE=DATE:20200830
+DTEND;VALUE=DATE:20200831
+SUMMARY:国家公园挑战（限量版奖章）
+DESCRIPTION:8 月 30 日，完成 1 英里（1.6 公里）或以上的徒
+ 步、步行、轮椅或跑步训练即可获得奖章。可用任何把
+ 训练写入「健康」的 App 记录。\n奖章英文名：National Park
+ s Challenge\n可获得日期：2020-08-30 ~ 2020-08-30（日历采用开
+ 区间，截止 2020-08-31 不含）\nApple Watch 通知日：2020-08-29\n
+ 随奖章附赠信息贴纸：4 张\n英文原始说明：This challenge c
+ elebrates the natural wonder of national parks. Earn your award on August 
+ 30 by recording a hike\, walk\, roll\, or run of a mile (1.6K) or more wit
+ h any app that adds workouts to Health.\n详情：https://projects.peterwu
+ nder.de/achievements/national_parks_2020/\n本日历由独立开源项目
+ 生成，与 Apple Inc. 无关联、未获其授权或认可。奖章模
+ 型、纹理与贴纸版权归 Apple Inc. 所有；本项目不收录任
+ 何奖章图片。
+URL:https://projects.peterwunder.de/achievements/national_parks_2020/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20201111-d7f5adf1@apple-fitness-achievements
+DTSTAMP:20201111T000000Z
+DTSTART;VALUE=DATE:20201111
+DTEND;VALUE=DATE:20201112
+SUMMARY:退伍军人节挑战（限量版奖章）
+DESCRIPTION:11 月 11 日退伍军人节，完成任意 11 分钟或以上
+ 的体能训练即可获得特别奖章。可用「体能训练」App 或
+ 任何把训练写入「健康」的 App 记录。\n奖章英文名：Vete
+ rans Day Challenge\n可获得日期：2020-11-11 ~ 2020-11-11（日历采
+ 用开区间，截止 2020-11-12 不含）\nApple Watch 通知日：2020-1
+ 1-10\n随奖章附赠信息贴纸：4 张\n英文原始说明：Earn this 
+ special award on November 11 by doing any workout for 11 minutes or more. 
+ Record your time with the Workout app or any app that adds workouts to Hea
+ lth.\n详情：https://projects.peterwunder.de/achievements/veterans_day_2
+ 020/\n本日历由独立开源项目生成，与 Apple Inc. 无关联、
+ 未获其授权或认可。奖章模型、纹理与贴纸版权归 Apple I
+ nc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/veterans_day_2020/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20201126-7f038687@apple-fitness-achievements
+DTSTAMP:20201126T000000Z
+DTSTART;VALUE=DATE:20201126
+DTEND;VALUE=DATE:20201127
+SUMMARY:感恩节挑战（限量版奖章）
+DESCRIPTION:11 月 26 日，完成至少 5 公里（3.1 英里）的步行
+ 、跑步或轮椅训练即可获得奖章。可用「体能训练」App 
+ 或任何把训练写入「健康」的 App。\n奖章英文名：Thanksgi
+ ving Day Challenge\n可获得日期：2020-11-26 ~ 2020-11-26（日历采
+ 用开区间，截止 2020-11-27 不含）\nApple Watch 通知日：2020-1
+ 1-25\n随奖章附赠信息贴纸：4 张\n英文原始说明：On Novembe
+ r 26\, let’s honor everyone who inspired us and kept us going this year.
+  Earn this award by doing any walk\, run\, or wheelchair workout of at lea
+ st 5K (3.1 mi). Use the Workout app or any app that adds workouts to Healt
+ h.\n详情：https://projects.peterwunder.de/achievements/turkey_trot_2020
+ /\n本日历由独立开源项目生成，与 Apple Inc. 无关联、未
+ 获其授权或认可。奖章模型、纹理与贴纸版权归 Apple Inc.
+  所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/turkey_trot_2020/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20210107-d9c049da@apple-fitness-achievements
+DTSTAMP:20210107T000000Z
+DTSTART;VALUE=DATE:20210107
+DTEND;VALUE=DATE:20210201
+SUMMARY:迎新年完美圆环挑战（限量版奖章）
+DESCRIPTION:在一月内连续 7 天合上全部三个健身圆环，即可
+ 获得「迎接新年」限量版奖章。\nApple 官方中文名称：「
+ 迎接新年」限量版奖章\n奖章英文名：Ring in the New Year Cha
+ llenge\n可获得日期：2021-01-07 ~ 2021-01-31（日历采用开区间
+ ，截止 2021-02-01 不含）\nApple Watch 通知日：2020-12-28\n随奖
+ 章附赠信息贴纸：5 张\n英文原始说明：Start 2021 off right. 
+ This January\, earn this award by closing all three rings for seven days i
+ n a row.\n详情：https://projects.peterwunder.de/achievements/new_year_2
+ 021/\n本日历由独立开源项目生成，与 Apple Inc. 无关联、
+ 未获其授权或认可。奖章模型、纹理与贴纸版权归 Apple I
+ nc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/new_year_2021/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20210201-cf9686a2@apple-fitness-achievements
+DTSTAMP:20210201T000000Z
+DTSTART;VALUE=DATE:20210201
+DTEND;VALUE=DATE:20210301
+SUMMARY:团结挑战（限量版奖章）
+DESCRIPTION:二月期间连续 7 天合上活动圆环（Move），即可
+ 获得团结挑战奖章（纪念黑人历史月）。\n奖章英文名：
+ Unity Challenge\n可获得日期：2021-02-01 ~ 2021-02-28（日历采用
+ 开区间，截止 2021-03-01 不含）\nApple Watch 通知日：2021-01-3
+ 1\n随奖章附赠信息贴纸：4 张\n英文原始说明：Let’s celeb
+ rate Black history this month and keep the momentum going all year long. T
+ o start\, earn this Unity award by closing your Move ring seven days in a 
+ row during February.\n详情：https://projects.peterwunder.de/achievement
+ s/unity_month_2021/\n本日历由独立开源项目生成，与 Apple Inc.
+  无关联、未获其授权或认可。奖章模型、纹理与贴纸版
+ 权归 Apple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/unity_month_2021/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20210214-bb77e4b6@apple-fitness-achievements
+DTSTAMP:20210214T000000Z
+DTSTART;VALUE=DATE:20210214
+DTEND;VALUE=DATE:20210215
+SUMMARY:心脏月挑战（限量版奖章）
+DESCRIPTION:2 月 14 日情人节当天，锻炼圆环累计达到 60 分
+ 钟即可获得心脏月挑战奖章。\n奖章英文名：Heart Month Cha
+ llenge\n可获得日期：2021-02-14 ~ 2021-02-14（日历采用开区间
+ ，截止 2021-02-15 不含）\nApple Watch 通知日：2021-02-13\n随奖
+ 章附赠信息贴纸：4 张\n英文原始说明：Show your heart some l
+ ove. Get this award by earning 60 minutes on your Exercise ring this Valen
+ tine’s Day\, February 14.\n详情：https://projects.peterwunder.de/achi
+ evements/heart_month_2021/\n本日历由独立开源项目生成，与 App
+ le Inc. 无关联、未获其授权或认可。奖章模型、纹理与贴
+ 纸版权归 Apple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/heart_month_2021/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20210308-ad85db98@apple-fitness-achievements
+DTSTAMP:20210308T000000Z
+DTSTART;VALUE=DATE:20210308
+DTEND;VALUE=DATE:20210309
+SUMMARY:国际妇女节挑战（限量版奖章）
+DESCRIPTION:3 月 8 日国际妇女节，完成任意 20 分钟或以上的
+ 体能训练即可获得奖章。可用「体能训练」App 或任何把
+ 训练写入「健康」的 App 记录。\n奖章英文名：International
+  Women’s Day Challenge\n可获得日期：2021-03-08 ~ 2021-03-08（日
+ 历采用开区间，截止 2021-03-09 不含）\nApple Watch 通知日：
+ 2021-03-07\n随奖章附赠信息贴纸：5 张\n英文原始说明：Marc
+ h 8 is a day to celebrate women around the world! Earn this award by doing
+  any workout for 20 minutes or more. Record your time with the Workout app
+  or any app that adds workouts to Health.\n详情：https://projects.peter
+ wunder.de/achievements/womens_day_2021/\n本日历由独立开源项目生
+ 成，与 Apple Inc. 无关联、未获其授权或认可。奖章模型
+ 、纹理与贴纸版权归 Apple Inc. 所有；本项目不收录任何
+ 奖章图片。
+URL:https://projects.peterwunder.de/achievements/womens_day_2021/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20210422-5e6613ed@apple-fitness-achievements
+DTSTAMP:20210422T000000Z
+DTSTART;VALUE=DATE:20210422
+DTEND;VALUE=DATE:20210423
+SUMMARY:世界地球日挑战（限量版奖章）
+DESCRIPTION:4 月 22 日世界地球日，完成任意 30 分钟或以上
+ 的体能训练即可获得奖章。可用「体能训练」App 或任何
+ 把训练写入「健康」的 App 记录。\n奖章英文名：Earth Day 
+ Challenge\n可获得日期：2021-04-22 ~ 2021-04-22（日历采用开区
+ 间，截止 2021-04-23 不含）\nApple Watch 通知日：2021-04-21\n随
+ 奖章附赠信息贴纸：4 张\n英文原始说明：Let’s get out and
+  celebrate the planet on Earth Day\, April 22. Do any workout for 30 minut
+ es or more to earn this award. Record your time with the Workout app or an
+ y app that adds workouts to Health.\n详情：https://projects.peterwunder
+ .de/achievements/earth_day_2021/\n本日历由独立开源项目生成，
+ 与 Apple Inc. 无关联、未获其授权或认可。奖章模型、纹
+ 理与贴纸版权归 Apple Inc. 所有；本项目不收录任何奖章
+ 图片。
+URL:https://projects.peterwunder.de/achievements/earth_day_2021/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20210429-ee258631@apple-fitness-achievements
+DTSTAMP:20210429T000000Z
+DTSTART;VALUE=DATE:20210429
+DTEND;VALUE=DATE:20210430
+SUMMARY:国际舞蹈日挑战（限量版奖章）
+DESCRIPTION:4 月 29 日国际舞蹈日，完成 20 分钟或以上的舞
+ 蹈训练即可获得奖章，用「体能训练」App 记录。\n奖章
+ 英文名：International Dance Day Challenge\n可获得日期：2021-04-2
+ 9 ~ 2021-04-29（日历采用开区间，截止 2021-04-30 不含）\nAppl
+ e Watch 通知日：2021-04-28\n随奖章附赠信息贴纸：4 张\n英
+ 文原始说明：Let’s groove! April 29 is International Dance Day. Ear
+ n this award by doing a Dance workout of 20 minutes or more. Record your t
+ ime with the Workout app.\n详情：https://projects.peterwunder.de/achiev
+ ements/dance_day_2021/\n本日历由独立开源项目生成，与 Apple I
+ nc. 无关联、未获其授权或认可。奖章模型、纹理与贴纸
+ 版权归 Apple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/dance_day_2021/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20210621-9c92612c@apple-fitness-achievements
+DTSTAMP:20210621T000000Z
+DTSTART;VALUE=DATE:20210621
+DTEND;VALUE=DATE:20210622
+SUMMARY:国际瑜伽日挑战（限量版奖章）
+DESCRIPTION:6 月 21 日国际瑜伽日，完成 20 分钟或以上的瑜
+ 伽训练即可获得奖章。可用任何把训练写入「健康」的 A
+ pp 记录。\n奖章英文名：Yoga Day Challenge\n可获得日期：2021
+ -06-21 ~ 2021-06-21（日历采用开区间，截止 2021-06-22 不含）\
+ nApple Watch 通知日：2021-06-20\n随奖章附赠信息贴纸：4 张\n
+ 英文原始说明：Earn this award inspired by the International Day of 
+ Yoga. On June 21\, do a yoga workout of 20 minutes or more. Record your ti
+ me with any app that adds workouts to Health.\n详情：https://projects.p
+ eterwunder.de/achievements/yoga_day_2021/\n本日历由独立开源项目
+ 生成，与 Apple Inc. 无关联、未获其授权或认可。奖章模
+ 型、纹理与贴纸版权归 Apple Inc. 所有；本项目不收录任
+ 何奖章图片。
+URL:https://projects.peterwunder.de/achievements/yoga_day_2021/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20210808-0dade2ad@apple-fitness-achievements
+DTSTAMP:20210808T000000Z
+DTSTART;VALUE=DATE:20210808
+DTEND;VALUE=DATE:20210809
+SUMMARY:全民健身日挑战（限量版奖章）
+DESCRIPTION:8 月 8 日全民健身日，完成任意 30 分钟或以上的
+ 体能训练即可获得奖章。可用「体能训练」App 或任何把
+ 训练写入「健康」的 App 记录。\nApple 官方中文名称：Appl
+ e Watch 健身记录挑战，庆祝全民健身日\n奖章英文名：Nati
+ onal Fitness Day Challenge\n可获得日期：2021-08-08 ~ 2021-08-08（
+ 日历采用开区间，截止 2021-08-09 不含）\nApple Watch 通知日
+ ：2021-08-07\n随奖章附赠信息贴纸：4 张\n英文原始说明：O
+ n August 8\, let’s all earn this award by doing any workout for at least
+  30 minutes. Record your time in the Workout app or any app that adds work
+ outs to Health.\n详情：https://projects.peterwunder.de/achievements/chi
+ na_fitness_day_2021/\n本日历由独立开源项目生成，与 Apple Inc
+ . 无关联、未获其授权或认可。奖章模型、纹理与贴纸版
+ 权归 Apple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/china_fitness_day_2021/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20210814-d79f6195@apple-fitness-achievements
+DTSTAMP:20210814T000000Z
+DTSTART;VALUE=DATE:20210814
+DTEND;VALUE=DATE:20210815
+SUMMARY:体育文化日挑战（限量版奖章）
+DESCRIPTION:8 月 14 日体育文化日，完成任意 30 分钟或以上
+ 的体能训练即可获得奖章。可用「体能训练」App 或其他
+ 把训练数据发送到「健康」的 App 记录。\n奖章英文名：P
+ hysical Culture Day Challenge\n可获得日期：2021-08-14 ~ 2021-08-14
+ （日历采用开区间，截止 2021-08-15 不含）\nApple Watch 通知
+ 日：2021-08-13\n随奖章附赠信息贴纸：4 张\n英文原始说明
+ ：On August 14 we’re celebrating Physical Culture Day! Earn this award 
+ by completing any workout for 30 minutes or more. Record time in the Worko
+ ut app or in any other app that sends workout data to the Health app.\n详
+ 情：https://projects.peterwunder.de/achievements/russia_fitness_day_2021
+ /\n本日历由独立开源项目生成，与 Apple Inc. 无关联、未
+ 获其授权或认可。奖章模型、纹理与贴纸版权归 Apple Inc.
+  所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/russia_fitness_day_2021/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20210828-2dd851e9@apple-fitness-achievements
+DTSTAMP:20210828T000000Z
+DTSTART;VALUE=DATE:20210828
+DTEND;VALUE=DATE:20210829
+SUMMARY:国家公园挑战（限量版奖章）
+DESCRIPTION:8 月 28 日，完成 1 英里（1.6 公里）或以上的徒
+ 步、步行、跑步或轮椅训练即可获得奖章。可用任何把
+ 训练写入「健康」的 App 记录。\n奖章英文名：National Park
+ s Challenge\n可获得日期：2021-08-28 ~ 2021-08-28（日历采用开
+ 区间，截止 2021-08-29 不含）\nApple Watch 通知日：2021-08-27\n
+ 随奖章附赠信息贴纸：4 张\n英文原始说明：Let’s take a d
+ ay to appreciate the beauty of national parks all over the world. On Augus
+ t 28\, earn this award by recording a hike\, walk\, run\, or wheelchair wo
+ rkout of a mile (1.6K) or more with any app that adds workouts to Health.\
+ n详情：https://projects.peterwunder.de/achievements/national_parks_2021
+ /\n本日历由独立开源项目生成，与 Apple Inc. 无关联、未
+ 获其授权或认可。奖章模型、纹理与贴纸版权归 Apple Inc.
+  所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/national_parks_2021/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20211111-1c17714e@apple-fitness-achievements
+DTSTAMP:20211111T000000Z
+DTSTART;VALUE=DATE:20211111
+DTEND;VALUE=DATE:20211112
+SUMMARY:退伍军人节挑战（限量版奖章）
+DESCRIPTION:11 月 11 日退伍军人节，完成任意 11 分钟或以上
+ 的体能训练即可获得特别奖章。可用「体能训练」App 或
+ 任何把训练写入「健康」的 App 记录。\n奖章英文名：Vete
+ rans Day Challenge\n可获得日期：2021-11-11 ~ 2021-11-11（日历采
+ 用开区间，截止 2021-11-12 不含）\nApple Watch 通知日：2021-1
+ 1-10\n随奖章附赠信息贴纸：4 张\n英文原始说明：Earn this 
+ special award on November 11 by doing any workout for 11 minutes or more. 
+ Record your time with the Workout app or any app that adds workouts to Hea
+ lth.\n详情：https://projects.peterwunder.de/achievements/veterans_day_2
+ 021/\n本日历由独立开源项目生成，与 Apple Inc. 无关联、
+ 未获其授权或认可。奖章模型、纹理与贴纸版权归 Apple I
+ nc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/veterans_day_2021/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20220107-ae1f9fea@apple-fitness-achievements
+DTSTAMP:20220107T000000Z
+DTSTART;VALUE=DATE:20220107
+DTEND;VALUE=DATE:20220201
+SUMMARY:迎新年完美圆环挑战（限量版奖章）
+DESCRIPTION:在一月内连续 7 天合上全部三个健身圆环，即可
+ 获得「迎接新年」限量版奖章。\nApple 官方中文名称：「
+ 迎接新年」限量版奖章\n奖章英文名：Ring in the New Year Cha
+ llenge\n可获得日期：2022-01-07 ~ 2022-01-31（日历采用开区间
+ ，截止 2022-02-01 不含）\nApple Watch 通知日：2021-12-28\n随奖
+ 章附赠信息贴纸：5 张\n英文原始说明：Start 2022 on a high n
+ ote. Earn this award by closing all three rings for seven days in a row in
+  January.\n详情：https://projects.peterwunder.de/achievements/new_year_
+ 2022/\n本日历由独立开源项目生成，与 Apple Inc. 无关联、
+ 未获其授权或认可。奖章模型、纹理与贴纸版权归 Apple I
+ nc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/new_year_2022/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20220201-25ad3330@apple-fitness-achievements
+DTSTAMP:20220201T000000Z
+DTSTART;VALUE=DATE:20220201
+DTEND;VALUE=DATE:20220216
+SUMMARY:春节挑战（限量版奖章）
+DESCRIPTION:2 月 1 日至 2 月 15 日期间，完成任意 20 分钟或
+ 以上的体能训练即可获得春节挑战奖章。可用「体能训
+ 练」App 或任何把训练写入「健康」的 App 记录。\n奖章英
+ 文名：Lunar New Year Challenge 2022\n可获得日期：2022-02-01 ~ 202
+ 2-02-15（日历采用开区间，截止 2022-02-16 不含）\nApple Watch
+  通知日：2022-01-31\n随奖章附赠信息贴纸：4 张\n英文原始
+ 说明：Balance this season of relaxation with a little exercise. Do any 
+ workout for at least 20 minutes between February 1 and 15 to get this awar
+ d. Record your workout with the Workout app or any app that adds workouts 
+ to Health.\n详情：https://projects.peterwunder.de/achievements/lunar_ne
+ w_year_2022/\n本日历由独立开源项目生成，与 Apple Inc. 无关
+ 联、未获其授权或认可。奖章模型、纹理与贴纸版权归 A
+ pple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/lunar_new_year_2022/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20220207-33553a30@apple-fitness-achievements
+DTSTAMP:20220207T000000Z
+DTSTART;VALUE=DATE:20220207
+DTEND;VALUE=DATE:20220301
+SUMMARY:团结挑战（限量版奖章）
+DESCRIPTION:二月期间连续 7 天合上活动圆环（Move），即可
+ 获得团结挑战奖章（纪念黑人历史月）。\n奖章英文名：
+ Unity Challenge\n可获得日期：2022-02-07 ~ 2022-02-28（日历采用
+ 开区间，截止 2022-03-01 不含）\nApple Watch 通知日：2022-01-3
+ 0\n随奖章附赠信息贴纸：5 张\n英文原始说明：This month\, 
+ let’s honor Black history and look forward to our future together. Earn 
+ this Unity award by closing your Move ring seven days in a row during Febr
+ uary.\n详情：https://projects.peterwunder.de/achievements/unity_month_2
+ 022/\n本日历由独立开源项目生成，与 Apple Inc. 无关联、
+ 未获其授权或认可。奖章模型、纹理与贴纸版权归 Apple I
+ nc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/unity_month_2022/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20220214-06aa414f@apple-fitness-achievements
+DTSTAMP:20220214T000000Z
+DTSTART;VALUE=DATE:20220214
+DTEND;VALUE=DATE:20220215
+SUMMARY:心脏月挑战（限量版奖章）
+DESCRIPTION:2 月 14 日情人节当天，锻炼圆环累计达到 30 分
+ 钟即可获得心脏月挑战奖章。\n奖章英文名：Heart Month Cha
+ llenge\n可获得日期：2022-02-14 ~ 2022-02-14（日历采用开区间
+ ，截止 2022-02-15 不含）\nApple Watch 通知日：2022-02-13\n随奖
+ 章附赠信息贴纸：5 张\n英文原始说明：This challenge is all 
+ about your heart. Earn 30 Exercise minutes on Valentine’s Day\, February
+  14\, to get this award.\n详情：https://projects.peterwunder.de/achieve
+ ments/heart_month_2022/\n本日历由独立开源项目生成，与 Apple 
+ Inc. 无关联、未获其授权或认可。奖章模型、纹理与贴纸
+ 版权归 Apple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/heart_month_2022/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20220308-b212dff9@apple-fitness-achievements
+DTSTAMP:20220308T000000Z
+DTSTART;VALUE=DATE:20220308
+DTEND;VALUE=DATE:20220309
+SUMMARY:国际妇女节挑战（限量版奖章）
+DESCRIPTION:3 月 8 日国际妇女节，完成任意 20 分钟或以上的
+ 体能训练即可获得奖章。可用「体能训练」App 或任何把
+ 训练写入「健康」的 App 记录。\n奖章英文名：International
+  Women’s Day Challenge\n可获得日期：2022-03-08 ~ 2022-03-08（日
+ 历采用开区间，截止 2022-03-09 不含）\nApple Watch 通知日：
+ 2022-03-07\n随奖章附赠信息贴纸：4 张\n英文原始说明：Marc
+ h 8 is a day to celebrate women around the world! Earn this award by doing
+  any workout for 20 minutes or more. Record your time with the Workout app
+  or any app that adds workouts to Health.\n详情：https://projects.peter
+ wunder.de/achievements/womens_day_2022/\n本日历由独立开源项目生
+ 成，与 Apple Inc. 无关联、未获其授权或认可。奖章模型
+ 、纹理与贴纸版权归 Apple Inc. 所有；本项目不收录任何
+ 奖章图片。
+URL:https://projects.peterwunder.de/achievements/womens_day_2022/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20220422-26c3a199@apple-fitness-achievements
+DTSTAMP:20220422T000000Z
+DTSTART;VALUE=DATE:20220422
+DTEND;VALUE=DATE:20220423
+SUMMARY:世界地球日挑战（限量版奖章）
+DESCRIPTION:4 月 22 日世界地球日，完成任意 30 分钟或以上
+ 的体能训练即可获得奖章。可用「体能训练」App 或任何
+ 写入「健康」的 App 记录。\n奖章英文名：Earth Day Challenge
+ \n可获得日期：2022-04-22 ~ 2022-04-22（日历采用开区间，截
+ 止 2022-04-23 不含）\nApple Watch 通知日：2022-04-21\n随奖章附
+ 赠信息贴纸：4 张\n英文原始说明：Let’s get moving and celeb
+ rate the planet. On April 22\, do any workout for 30 minutes or more to ea
+ rn this award. Record it with the Workout app or any app that adds to Heal
+ th.\n详情：https://projects.peterwunder.de/achievements/earth_day_2022/
+ \n本日历由独立开源项目生成，与 Apple Inc. 无关联、未获
+ 其授权或认可。奖章模型、纹理与贴纸版权归 Apple Inc. 
+ 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/earth_day_2022/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20220429-d38d662f@apple-fitness-achievements
+DTSTAMP:20220429T000000Z
+DTSTART;VALUE=DATE:20220429
+DTEND;VALUE=DATE:20220430
+SUMMARY:国际舞蹈日挑战（限量版奖章）
+DESCRIPTION:4 月 29 日国际舞蹈日，记录 20 分钟或以上的舞
+ 蹈训练即可获得奖章。可用「体能训练」App 或任何把训
+ 练写入「健康」的 App。\n奖章英文名：International Dance Day
+  Challenge\n可获得日期：2022-04-29 ~ 2022-04-29（日历采用开区
+ 间，截止 2022-04-30 不含）\nApple Watch 通知日：2022-04-28\n随
+ 奖章附赠信息贴纸：4 张\n英文原始说明：Time to groove! Ear
+ n this award by recording a Dance workout of 20 minutes or more on Interna
+ tional Dance Day\, April 29. Record it with the Workout app or any app tha
+ t adds workouts to Health.\n详情：https://projects.peterwunder.de/achie
+ vements/dance_day_2022/\n本日历由独立开源项目生成，与 Apple 
+ Inc. 无关联、未获其授权或认可。奖章模型、纹理与贴纸
+ 版权归 Apple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/dance_day_2022/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20220621-102e3974@apple-fitness-achievements
+DTSTAMP:20220621T000000Z
+DTSTART;VALUE=DATE:20220621
+DTEND;VALUE=DATE:20220622
+SUMMARY:国际瑜伽日挑战（限量版奖章）
+DESCRIPTION:6 月 21 日国际瑜伽日，完成 20 分钟或以上的瑜
+ 伽训练即可获得奖章。可用任何把训练写入「健康」的 A
+ pp 记录。\n奖章英文名：Yoga Day Challenge\n可获得日期：2022
+ -06-21 ~ 2022-06-21（日历采用开区间，截止 2022-06-22 不含）\
+ nApple Watch 通知日：2022-06-20\n随奖章附赠信息贴纸：4 张\n
+ 英文原始说明：Join in on the International Day of Yoga. On June 21\
+ , do a Yoga workout of 20 minutes or more and you’ll win this award. Rec
+ ord your time with any app that adds workouts to Health.\n详情：https:/
+ /projects.peterwunder.de/achievements/yoga_day_2022/\n本日历由独立
+ 开源项目生成，与 Apple Inc. 无关联、未获其授权或认可
+ 。奖章模型、纹理与贴纸版权归 Apple Inc. 所有；本项目
+ 不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/yoga_day_2022/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20220808-45ffc3ca@apple-fitness-achievements
+DTSTAMP:20220808T000000Z
+DTSTART;VALUE=DATE:20220808
+DTEND;VALUE=DATE:20220809
+SUMMARY:全民健身日挑战（限量版奖章）
+DESCRIPTION:8 月 8 日全民健身日，完成任意 20 分钟或以上的
+ 体能训练即可获得奖章。可用「体能训练」App 或任何把
+ 训练写入「健康」的 App 记录。\nApple 官方中文名称：Appl
+ e Watch 健身记录挑战，庆祝全民健身日\n奖章英文名：Nati
+ onal Fitness Day Challenge\n可获得日期：2022-08-08 ~ 2022-08-08（
+ 日历采用开区间，截止 2022-08-09 不含）\nApple Watch 通知日
+ ：2022-08-07\n随奖章附赠信息贴纸：4 张\n英文原始说明：O
+ n August 8\, earn this award by doing any workout for at least 20 minutes.
+  Record your time in the Workout app or any app that adds workouts to Heal
+ th.\n详情：https://projects.peterwunder.de/achievements/china_fitness_d
+ ay_2022/\n本日历由独立开源项目生成，与 Apple Inc. 无关联
+ 、未获其授权或认可。奖章模型、纹理与贴纸版权归 Appl
+ e Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/china_fitness_day_2022/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20220827-dd7c42cf@apple-fitness-achievements
+DTSTAMP:20220827T000000Z
+DTSTART;VALUE=DATE:20220827
+DTEND;VALUE=DATE:20220828
+SUMMARY:国家公园挑战（限量版奖章）
+DESCRIPTION:8 月 27 日，完成 1 英里（1.6 公里）或以上的徒
+ 步、步行、跑步或轮椅训练即可获得奖章。可用任何把
+ 训练写入「健康」的 App 记录。\n奖章英文名：National Park
+ s Challenge\n可获得日期：2022-08-27 ~ 2022-08-27（日历采用开
+ 区间，截止 2022-08-28 不含）\nApple Watch 通知日：2022-08-26\n
+ 随奖章附赠信息贴纸：4 张\n英文原始说明：Let’s celebrat
+ e the beauty of national parks everywhere. On August 27\, earn this award 
+ by recording a hike\, walk\, run\, or wheelchair workout of a mile (1.6K) 
+ or more with any app that adds workouts to Health.\n详情：https://proje
+ cts.peterwunder.de/achievements/national_parks_2022/\n本日历由独立
+ 开源项目生成，与 Apple Inc. 无关联、未获其授权或认可
+ 。奖章模型、纹理与贴纸版权归 Apple Inc. 所有；本项目
+ 不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/national_parks_2022/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20221111-c7ed3d0e@apple-fitness-achievements
+DTSTAMP:20221111T000000Z
+DTSTART;VALUE=DATE:20221111
+DTEND;VALUE=DATE:20221112
+SUMMARY:退伍军人节挑战（限量版奖章）
+DESCRIPTION:11 月 11 日退伍军人节，完成任意 11 分钟或以上
+ 的体能训练即可获得特别奖章。可用「体能训练」App 或
+ 任何把训练写入「健康」的 App 记录。\n奖章英文名：Vete
+ rans Day Challenge\n可获得日期：2022-11-11 ~ 2022-11-11（日历采
+ 用开区间，截止 2022-11-12 不含）\nApple Watch 通知日：2022-1
+ 1-10\n随奖章附赠信息贴纸：4 张\n英文原始说明：Earn this 
+ special award on November 11 by doing any workout for 11 minutes or more. 
+ Record your time with the Workout app or any app that adds workouts to Hea
+ lth.\n详情：https://projects.peterwunder.de/achievements/veterans_day_2
+ 022/\n本日历由独立开源项目生成，与 Apple Inc. 无关联、
+ 未获其授权或认可。奖章模型、纹理与贴纸版权归 Apple I
+ nc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/veterans_day_2022/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20230107-6e7fa8cf@apple-fitness-achievements
+DTSTAMP:20230107T000000Z
+DTSTART;VALUE=DATE:20230107
+DTEND;VALUE=DATE:20230201
+SUMMARY:迎新年完美圆环挑战（限量版奖章）
+DESCRIPTION:在一月内连续 7 天合上全部三个健身圆环，即可
+ 获得「迎接新年」限量版奖章。\nApple 官方中文名称：「
+ 迎接新年」限量版奖章\n奖章英文名：Ring in the New Year Cha
+ llenge\n可获得日期：2023-01-07 ~ 2023-01-31（日历采用开区间
+ ，截止 2023-02-01 不含）\nApple Watch 通知日：2022-12-28\n随奖
+ 章附赠信息贴纸：5 张\n英文原始说明：Start 2023 off right. 
+ Earn this award by closing all three rings for seven days in a row in Janu
+ ary.\n详情：https://projects.peterwunder.de/achievements/new_year_2023/
+ \n本日历由独立开源项目生成，与 Apple Inc. 无关联、未获
+ 其授权或认可。奖章模型、纹理与贴纸版权归 Apple Inc. 
+ 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/new_year_2023/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20230122-4a0fe7ce@apple-fitness-achievements
+DTSTAMP:20230122T000000Z
+DTSTART;VALUE=DATE:20230122
+DTEND;VALUE=DATE:20230206
+SUMMARY:春节挑战（限量版奖章）
+DESCRIPTION:1 月 22 日至 2 月 5 日期间，完成任意 20 分钟或
+ 以上的体能训练即可获得春节挑战奖章（兔年）。可用
+ 任何把训练写入「健康」的 App 记录。\n奖章英文名：Luna
+ r New Year Challenge 2023\n可获得日期：2023-01-22 ~ 2023-02-05（日
+ 历采用开区间，截止 2023-02-06 不含）\nApple Watch 通知日：
+ 2023-01-21\n随奖章附赠信息贴纸：4 张\n英文原始说明：Let
+ ’s get moving and celebrate the Year of the Rabbit. Do any workout for a
+ t least 20 minutes between January 22 and February 5 to get this award. Re
+ cord your workout with any app that adds workouts to Health.\n详情：htt
+ ps://projects.peterwunder.de/achievements/lunar_new_year_2023/\n本日历
+ 由独立开源项目生成，与 Apple Inc. 无关联、未获其授权
+ 或认可。奖章模型、纹理与贴纸版权归 Apple Inc. 所有；
+ 本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/lunar_new_year_2023/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20230207-90d029d9@apple-fitness-achievements
+DTSTAMP:20230207T000000Z
+DTSTART;VALUE=DATE:20230207
+DTEND;VALUE=DATE:20230301
+SUMMARY:团结挑战（限量版奖章）
+DESCRIPTION:二月期间连续 7 天合上活动圆环（Move），即可
+ 获得团结挑战奖章（纪念黑人历史月）。\n奖章英文名：
+ Unity Challenge\n可获得日期：2023-02-07 ~ 2023-02-28（日历采用
+ 开区间，截止 2023-03-01 不含）\nApple Watch 通知日：2023-01-3
+ 0\n随奖章附赠信息贴纸：4 张\n英文原始说明：Let’s come 
+ together to honor Black history. Earn this Unity award by closing your Mov
+ e ring for seven days in a row during February.\n详情：https://projects
+ .peterwunder.de/achievements/unity_month_2023/\n本日历由独立开源
+ 项目生成，与 Apple Inc. 无关联、未获其授权或认可。奖
+ 章模型、纹理与贴纸版权归 Apple Inc. 所有；本项目不收
+ 录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/unity_month_2023/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20230214-50f95ad1@apple-fitness-achievements
+DTSTAMP:20230214T000000Z
+DTSTART;VALUE=DATE:20230214
+DTEND;VALUE=DATE:20230215
+SUMMARY:心脏月挑战（限量版奖章）
+DESCRIPTION:2 月 14 日情人节当天合上锻炼圆环，即可获得心
+ 脏月挑战奖章。\n奖章英文名：Heart Month Challenge\n可获得
+ 日期：2023-02-14 ~ 2023-02-14（日历采用开区间，截止 2023-02-
+ 15 不含）\nApple Watch 通知日：2023-02-13\n随奖章附赠信息贴
+ 纸：4 张\n英文原始说明：Show your heart some love this Valentine
+ ’s Day. Close your Exercise ring on February 14 to get this award.\n详
+ 情：https://projects.peterwunder.de/achievements/heart_month_2023/\n本
+ 日历由独立开源项目生成，与 Apple Inc. 无关联、未获其
+ 授权或认可。奖章模型、纹理与贴纸版权归 Apple Inc. 所
+ 有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/heart_month_2023/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20230308-8b1bbca9@apple-fitness-achievements
+DTSTAMP:20230308T000000Z
+DTSTART;VALUE=DATE:20230308
+DTEND;VALUE=DATE:20230309
+SUMMARY:国际妇女节挑战（限量版奖章）
+DESCRIPTION:3 月 8 日国际妇女节，完成任意 20 分钟或以上的
+ 体能训练即可获得奖章。可用「体能训练」App 或任何把
+ 训练写入「健康」的 App 记录。\n奖章英文名：International
+  Women’s Day Challenge\n可获得日期：2023-03-08 ~ 2023-03-08（日
+ 历采用开区间，截止 2023-03-09 不含）\nApple Watch 通知日：
+ 2023-03-07\n随奖章附赠信息贴纸：4 张\n英文原始说明：On M
+ arch 8\, show your support for the empowerment of women everywhere. Do any
+  workout for 20 minutes or more to earn this award. Record your time with 
+ the Workout app or any app that adds workouts to Health.\n详情：https:/
+ /projects.peterwunder.de/achievements/womens_day_2023/\n本日历由独立
+ 开源项目生成，与 Apple Inc. 无关联、未获其授权或认可
+ 。奖章模型、纹理与贴纸版权归 Apple Inc. 所有；本项目
+ 不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/womens_day_2023/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20230422-b9bf56d1@apple-fitness-achievements
+DTSTAMP:20230422T000000Z
+DTSTART;VALUE=DATE:20230422
+DTEND;VALUE=DATE:20230423
+SUMMARY:世界地球日挑战（限量版奖章）
+DESCRIPTION:4 月 22 日世界地球日，完成任意 30 分钟或以上
+ 的体能训练即可获得奖章。可用「体能训练」App 或任何
+ 写入「健康」的 App 记录。\n奖章英文名：Earth Day Challenge
+ \n可获得日期：2023-04-22 ~ 2023-04-22（日历采用开区间，截
+ 止 2023-04-23 不含）\nApple Watch 通知日：2023-04-21\n随奖章附
+ 赠信息贴纸：4 张\n英文原始说明：Let’s get out there and sh
+ ow some love for the planet. On April 22\, do any workout for 30 minutes o
+ r more to earn this award. Record it with the Workout app or any app that 
+ adds to Health.\n详情：https://projects.peterwunder.de/achievements/ear
+ th_day_2023/\n本日历由独立开源项目生成，与 Apple Inc. 无关
+ 联、未获其授权或认可。奖章模型、纹理与贴纸版权归 A
+ pple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/earth_day_2023/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20230429-35083e38@apple-fitness-achievements
+DTSTAMP:20230429T000000Z
+DTSTART;VALUE=DATE:20230429
+DTEND;VALUE=DATE:20230430
+SUMMARY:国际舞蹈日挑战（限量版奖章）
+DESCRIPTION:4 月 29 日国际舞蹈日，记录 20 分钟或以上的舞
+ 蹈训练即可获得奖章。可用「体能训练」App 或任何把训
+ 练写入「健康」的 App。\n奖章英文名：International Dance Day
+  Challenge\n可获得日期：2023-04-29 ~ 2023-04-29（日历采用开区
+ 间，截止 2023-04-30 不含）\nApple Watch 通知日：2023-04-28\n随
+ 奖章附赠信息贴纸：4 张\n英文原始说明：Get into the groove
+ ! Earn this award by recording a Dance workout of 20 minutes or more on In
+ ternational Dance Day\, April 29. Record it with the Workout app or any ap
+ p that adds workouts to Health.\n详情：https://projects.peterwunder.de/
+ achievements/dance_day_2023/\n本日历由独立开源项目生成，与 A
+ pple Inc. 无关联、未获其授权或认可。奖章模型、纹理与
+ 贴纸版权归 Apple Inc. 所有；本项目不收录任何奖章图片
+ 。
+URL:https://projects.peterwunder.de/achievements/dance_day_2023/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20230621-d59be91d@apple-fitness-achievements
+DTSTAMP:20230621T000000Z
+DTSTART;VALUE=DATE:20230621
+DTEND;VALUE=DATE:20230622
+SUMMARY:国际瑜伽日挑战（限量版奖章）
+DESCRIPTION:6 月 21 日国际瑜伽日，完成 10 分钟或以上的瑜
+ 伽训练即可获得奖章。可用「体能训练」App 或任何把训
+ 练写入「健康」的 App 记录。\n奖章英文名：Yoga Day Challen
+ ge\n可获得日期：2023-06-21 ~ 2023-06-21（日历采用开区间，
+ 截止 2023-06-22 不含）\nApple Watch 通知日：2023-06-20\n随奖章
+ 附赠信息贴纸：4 张\n英文原始说明：Join in on the Internatio
+ nal Day of Yoga. On June 21\, do a yoga workout of 10 minutes or more and 
+ you’ll earn this award. Record it with the Workout app or any app that a
+ dds workouts to Health.\n详情：https://projects.peterwunder.de/achievem
+ ents/yoga_day_2023/\n本日历由独立开源项目生成，与 Apple Inc.
+  无关联、未获其授权或认可。奖章模型、纹理与贴纸版
+ 权归 Apple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/yoga_day_2023/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20230808-9ad5dd9b@apple-fitness-achievements
+DTSTAMP:20230808T000000Z
+DTSTART;VALUE=DATE:20230808
+DTEND;VALUE=DATE:20230809
+SUMMARY:全民健身日挑战（限量版奖章）
+DESCRIPTION:8 月 8 日全民健身日，完成任意 20 分钟或以上的
+ 体能训练即可获得奖章。可用「体能训练」App 或任何把
+ 训练写入「健康」的 App 记录。\nApple 官方中文名称：Appl
+ e Watch 健身记录挑战，庆祝全民健身日\n奖章英文名：Nati
+ onal Fitness Day Challenge\n可获得日期：2023-08-08 ~ 2023-08-08（
+ 日历采用开区间，截止 2023-08-09 不含）\nApple Watch 通知日
+ ：2023-08-07\n随奖章附赠信息贴纸：4 张\n英文原始说明：B
+ ring the energy for National Fitness Day! On August 8\, earn this award by
+  doing any workout for at least 20 minutes. Record your time in the Workou
+ t app or any app that adds workouts to Health.\n详情：https://projects.
+ peterwunder.de/achievements/china_fitness_day_2023/\n本日历由独立开
+ 源项目生成，与 Apple Inc. 无关联、未获其授权或认可。
+ 奖章模型、纹理与贴纸版权归 Apple Inc. 所有；本项目不
+ 收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/china_fitness_day_2023/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20230826-193949a7@apple-fitness-achievements
+DTSTAMP:20230826T000000Z
+DTSTART;VALUE=DATE:20230826
+DTEND;VALUE=DATE:20230827
+SUMMARY:国家公园挑战（限量版奖章）
+DESCRIPTION:8 月 26 日，完成任意 20 分钟或以上的体能训练
+ 即可获得奖章。可用任何把训练写入「健康」的 App 记录
+ 。\n奖章英文名：National Parks Challenge\n可获得日期：2023-08
+ -26 ~ 2023-08-26（日历采用开区间，截止 2023-08-27 不含）\nAp
+ ple Watch 通知日：2023-08-25\n随奖章附赠信息贴纸：4 张\n英
+ 文原始说明：Let’s get out and celebrate national parks everywhere.
+  On August 26\, earn this award by recording a workout of 20 minutes or mo
+ re with any app that adds workouts to Health.\n详情：https://projects.p
+ eterwunder.de/achievements/national_parks_2023/\n本日历由独立开源
+ 项目生成，与 Apple Inc. 无关联、未获其授权或认可。奖
+ 章模型、纹理与贴纸版权归 Apple Inc. 所有；本项目不收
+ 录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/national_parks_2023/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20231111-18949c7d@apple-fitness-achievements
+DTSTAMP:20231111T000000Z
+DTSTART;VALUE=DATE:20231111
+DTEND;VALUE=DATE:20231112
+SUMMARY:退伍军人节挑战（限量版奖章）
+DESCRIPTION:11 月 11 日退伍军人节，完成任意 11 分钟或以上
+ 的体能训练即可获得奖章。可用「体能训练」App 或任何
+ 把训练写入「健康」的 App 记录。\n奖章英文名：Veterans D
+ ay Challenge\n可获得日期：2023-11-11 ~ 2023-11-11（日历采用开
+ 区间，截止 2023-11-12 不含）\nApple Watch 通知日：2023-11-10\n
+ 随奖章附赠信息贴纸：4 张\n英文原始说明：Earn this award 
+ on November 11 by doing any workout for 11 minutes or more. Record your ti
+ me with the Workout app or any app that adds workouts to Health.\n详情
+ ：https://projects.peterwunder.de/achievements/veterans_day_2023/\n本日
+ 历由独立开源项目生成，与 Apple Inc. 无关联、未获其授
+ 权或认可。奖章模型、纹理与贴纸版权归 Apple Inc. 所有
+ ；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/veterans_day_2023/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20240107-c19ac1c1@apple-fitness-achievements
+DTSTAMP:20240107T000000Z
+DTSTART;VALUE=DATE:20240107
+DTEND;VALUE=DATE:20240201
+SUMMARY:迎新年完美圆环挑战（限量版奖章）
+DESCRIPTION:在一月内连续 7 天合上全部三个健身圆环，即可
+ 获得「迎接新年」限量版奖章。\nApple 官方中文名称：「
+ 迎接新年」限量版奖章\n奖章英文名：Ring in the New Year Cha
+ llenge\n可获得日期：2024-01-07 ~ 2024-01-31（日历采用开区间
+ ，截止 2024-02-01 不含）\nApple Watch 通知日：2023-12-28\n随奖
+ 章附赠信息贴纸：5 张\n英文原始说明：Let’s go for it in 2
+ 024. Earn this award by closing all three rings for seven days in a row in
+  January.\n详情：https://projects.peterwunder.de/achievements/new_year_
+ 2024/\n本日历由独立开源项目生成，与 Apple Inc. 无关联、
+ 未获其授权或认可。奖章模型、纹理与贴纸版权归 Apple I
+ nc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/new_year_2024/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20240214-c8383cee@apple-fitness-achievements
+DTSTAMP:20240214T000000Z
+DTSTART;VALUE=DATE:20240214
+DTEND;VALUE=DATE:20240215
+SUMMARY:心脏月挑战（限量版奖章）
+DESCRIPTION:2 月 14 日情人节当天合上锻炼圆环，即可获得心
+ 脏月挑战奖章。\n奖章英文名：Heart Month Challenge\n可获得
+ 日期：2024-02-14 ~ 2024-02-14（日历采用开区间，截止 2024-02-
+ 15 不含）\nApple Watch 通知日：2024-02-13\n随奖章附赠信息贴
+ 纸：4 张\n英文原始说明：This Valentine’s day\, it’s all abou
+ t heart. Close your Exercise ring on February 14 to get this award.\n详
+ 情：https://projects.peterwunder.de/achievements/heart_month_2024/\n本
+ 日历由独立开源项目生成，与 Apple Inc. 无关联、未获其
+ 授权或认可。奖章模型、纹理与贴纸版权归 Apple Inc. 所
+ 有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/heart_month_2024/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20240422-d709a43e@apple-fitness-achievements
+DTSTAMP:20240422T000000Z
+DTSTART;VALUE=DATE:20240422
+DTEND;VALUE=DATE:20240423
+SUMMARY:世界地球日挑战（限量版奖章）
+DESCRIPTION:4 月 22 日世界地球日，完成任意 30 分钟或以上
+ 的体能训练即可获得奖章。可用「体能训练」App 或任何
+ 写入「健康」的 App 记录。\n奖章英文名：Earth Day Challenge
+ \n可获得日期：2024-04-22 ~ 2024-04-22（日历采用开区间，截
+ 止 2024-04-23 不含）\nApple Watch 通知日：2024-04-21\n随奖章附
+ 赠信息贴纸：4 张\n英文原始说明：Let’s get moving for the p
+ lanet. On April 22\, do any workout for 30 minutes or more to earn this aw
+ ard. Record it with the Workout app or any app that adds to Health.\n详
+ 情：https://projects.peterwunder.de/achievements/earth_day_2024/\n本日
+ 历由独立开源项目生成，与 Apple Inc. 无关联、未获其授
+ 权或认可。奖章模型、纹理与贴纸版权归 Apple Inc. 所有
+ ；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/earth_day_2024/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20240429-6225f55a@apple-fitness-achievements
+DTSTAMP:20240429T000000Z
+DTSTART;VALUE=DATE:20240429
+DTEND;VALUE=DATE:20240430
+SUMMARY:国际舞蹈日挑战（限量版奖章）
+DESCRIPTION:4 月 29 日国际舞蹈日，记录 20 分钟或以上的舞
+ 蹈训练即可获得奖章。可用「体能训练」App 或任何把训
+ 练写入「健康」的 App。\n奖章英文名：International Dance Day
+  Challenge\n可获得日期：2024-04-29 ~ 2024-04-29（日历采用开区
+ 间，截止 2024-04-30 不含）\nApple Watch 通知日：2024-04-28\n随
+ 奖章附赠信息贴纸：4 张\n英文原始说明：Earn this award by 
+ recording a Dance workout of 20 minutes or more on International Dance Day
+ \, April 29. Record it with the Workout app or any app that adds workouts 
+ to Health.\n详情：https://projects.peterwunder.de/achievements/dance_da
+ y_2024/\n本日历由独立开源项目生成，与 Apple Inc. 无关联
+ 、未获其授权或认可。奖章模型、纹理与贴纸版权归 Appl
+ e Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/dance_day_2024/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20240521-394d6c69@apple-fitness-achievements
+DTSTAMP:20240521T000000Z
+DTSTART;VALUE=DATE:20240521
+DTEND;VALUE=DATE:20240522
+SUMMARY:世界冥想日挑战（限量版奖章）
+DESCRIPTION:5 月 21 日世界冥想日，用「正念」App 或任何写
+ 入「健康」的 App 记录 5 分钟或以上的正念分钟数，即可
+ 获得特别奖章。\n奖章英文名：World Meditation Day Challenge\n
+ 可获得日期：2024-05-21 ~ 2024-05-21（日历采用开区间，截止
+  2024-05-22 不含）\nApple Watch 通知日：2024-05-20\n随奖章附赠
+ 信息贴纸：4 张\n英文原始说明：Let’s celebrate World Meditat
+ ion Day! On May 21\, record 5 mindful minutes or more with the Mindfulness
+  app or any app that adds mindful minutes to Health to earn this special b
+ adge.\n详情：https://projects.peterwunder.de/achievements/meditation_da
+ y_2024/\n本日历由独立开源项目生成，与 Apple Inc. 无关联
+ 、未获其授权或认可。奖章模型、纹理与贴纸版权归 Appl
+ e Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/meditation_day_2024/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20240605-7ff6ab01@apple-fitness-achievements
+DTSTAMP:20240605T000000Z
+DTSTART;VALUE=DATE:20240605
+DTEND;VALUE=DATE:20240606
+SUMMARY:全球跑步日挑战（限量版奖章）
+DESCRIPTION:6 月 5 日全球跑步日，记录一次跑步训练并达到
+ 至少 5 公里即可获得特别奖章。\n奖章英文名：Running Day 
+ Challenge\n可获得日期：2024-06-05 ~ 2024-06-05（日历采用开区
+ 间，截止 2024-06-06 不含）\nApple Watch 通知日：2024-06-04\n随
+ 奖章附赠信息贴纸：4 张\n英文原始说明：Hit the road\, trai
+ l\, track\, or tread for Global Running Day! Record a running workout and 
+ go at least 5 km on June 5 to earn this special badge.\n详情：https://p
+ rojects.peterwunder.de/achievements/running_day_2024/\n本日历由独立
+ 开源项目生成，与 Apple Inc. 无关联、未获其授权或认可
+ 。奖章模型、纹理与贴纸版权归 Apple Inc. 所有；本项目
+ 不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/running_day_2024/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20240621-feeaf271@apple-fitness-achievements
+DTSTAMP:20240621T000000Z
+DTSTART;VALUE=DATE:20240621
+DTEND;VALUE=DATE:20240622
+SUMMARY:国际瑜伽日挑战（限量版奖章）
+DESCRIPTION:6 月 21 日国际瑜伽日，完成 10 分钟或以上的瑜
+ 伽训练即可获得奖章。可用「体能训练」App 或任何把训
+ 练写入「健康」的 App 记录。\n奖章英文名：Yoga Day Challen
+ ge\n可获得日期：2024-06-21 ~ 2024-06-21（日历采用开区间，
+ 截止 2024-06-22 不含）\nApple Watch 通知日：2024-06-20\n随奖章
+ 附赠信息贴纸：4 张\n英文原始说明：Find your flow on Interna
+ tional Day of Yoga. On June 21\, do a yoga workout of 10 minutes or more a
+ nd you’ll earn this award. Record it with the Workout app or any app tha
+ t adds workouts to Health.\n详情：https://projects.peterwunder.de/achie
+ vements/yoga_day_2024/\n本日历由独立开源项目生成，与 Apple I
+ nc. 无关联、未获其授权或认可。奖章模型、纹理与贴纸
+ 版权归 Apple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/yoga_day_2024/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20240808-14d4ba98@apple-fitness-achievements
+DTSTAMP:20240808T000000Z
+DTSTART;VALUE=DATE:20240808
+DTEND;VALUE=DATE:20240809
+SUMMARY:全民健身日挑战（限量版奖章）
+DESCRIPTION:8 月 8 日全民健身日，完成任意 20 分钟或以上的
+ 体能训练即可获得奖章。可用「体能训练」App 或任何把
+ 训练写入「健康」的 App 记录。\nApple 官方中文名称：Appl
+ e Watch 健身记录挑战，庆祝全民健身日\n奖章英文名：Nati
+ onal Fitness Day Challenge\n可获得日期：2024-08-08 ~ 2024-08-08（
+ 日历采用开区间，截止 2024-08-09 不含）\nApple Watch 通知日
+ ：2024-08-07\n随奖章附赠信息贴纸：4 张\n英文原始说明：G
+ et active for National Fitness Day! On August 8\, earn this award by doing
+  any workout for at least 20 minutes. Record your time in the Workout app 
+ or any app that adds workouts to Health.\n详情：https://projects.peterw
+ under.de/achievements/china_fitness_day_2024/\n本日历由独立开源项
+ 目生成，与 Apple Inc. 无关联、未获其授权或认可。奖章
+ 模型、纹理与贴纸版权归 Apple Inc. 所有；本项目不收录
+ 任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/china_fitness_day_2024/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20240825-00ee362e@apple-fitness-achievements
+DTSTAMP:20240825T000000Z
+DTSTART;VALUE=DATE:20240825
+DTEND;VALUE=DATE:20240826
+SUMMARY:国家公园挑战（限量版奖章）
+DESCRIPTION:8 月 25 日，完成任意 20 分钟或以上的体能训练
+ 即可获得奖章。可用任何把训练写入「健康」的 App 记录
+ 。\n奖章英文名：National Parks Challenge\n可获得日期：2024-08
+ -25 ~ 2024-08-25（日历采用开区间，截止 2024-08-26 不含）\nAp
+ ple Watch 通知日：2024-08-24\n随奖章附赠信息贴纸：4 张\n英
+ 文原始说明：On August 25\, let’s celebrate national parks around t
+ he world. Earn this award by recording any workout of 20 minutes or more w
+ ith any app that adds workouts to Health.\n详情：https://projects.peter
+ wunder.de/achievements/national_parks_2024/\n本日历由独立开源项
+ 目生成，与 Apple Inc. 无关联、未获其授权或认可。奖章
+ 模型、纹理与贴纸版权归 Apple Inc. 所有；本项目不收录
+ 任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/national_parks_2024/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20241010-5ff36022@apple-fitness-achievements
+DTSTAMP:20241010T000000Z
+DTSTART;VALUE=DATE:20241010
+DTEND;VALUE=DATE:20241011
+SUMMARY:世界心理健康日挑战（限量版奖章）
+DESCRIPTION:10 月 10 日世界心理健康日，用任何写入「健康
+ 」的 App 记录 10 分钟正念分钟数即可获得奖章。\n奖章英
+ 文名：Mental Health Day Challenge\n可获得日期：2024-10-10 ~ 2024-
+ 10-10（日历采用开区间，截止 2024-10-11 不含）\nApple Watch 
+ 通知日：2024-10-09\n随奖章附赠信息贴纸：4 张\n英文原始
+ 说明：Let’s bring awareness to all the ways we can take care of our m
+ ental health. On October 10\, record 10 mindful minutes with any app that 
+ adds to Health to get this award.\n详情：https://projects.peterwunder.d
+ e/achievements/mindful_month_2024/\n本日历由独立开源项目生成
+ ，与 Apple Inc. 无关联、未获其授权或认可。奖章模型、
+ 纹理与贴纸版权归 Apple Inc. 所有；本项目不收录任何奖
+ 章图片。
+URL:https://projects.peterwunder.de/achievements/mindful_month_2024/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20241111-a80f18fa@apple-fitness-achievements
+DTSTAMP:20241111T000000Z
+DTSTART;VALUE=DATE:20241111
+DTEND;VALUE=DATE:20241112
+SUMMARY:退伍军人节挑战（限量版奖章）
+DESCRIPTION:11 月 11 日退伍军人节，完成任意 11 分钟或以上
+ 的体能训练即可获得奖章。可用「体能训练」App 或任何
+ 把训练写入「健康」的 App 记录。\n奖章英文名：Veterans D
+ ay Challenge\n可获得日期：2024-11-11 ~ 2024-11-11（日历采用开
+ 区间，截止 2024-11-12 不含）\nApple Watch 通知日：2024-11-10\n
+ 随奖章附赠信息贴纸：4 张\n英文原始说明：Earn this award 
+ on November 11 by doing any workout for 11 minutes or more. Record your ti
+ me with the Workout app or any app that adds workouts to Health.\n详情
+ ：https://projects.peterwunder.de/achievements/veterans_day_2024/\n本日
+ 历由独立开源项目生成，与 Apple Inc. 无关联、未获其授
+ 权或认可。奖章模型、纹理与贴纸版权归 Apple Inc. 所有
+ ；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/veterans_day_2024/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20250107-e5f75d8c@apple-fitness-achievements
+DTSTAMP:20250107T000000Z
+DTSTART;VALUE=DATE:20250107
+DTEND;VALUE=DATE:20250201
+SUMMARY:迎新年完美圆环挑战（限量版奖章）
+DESCRIPTION:在一月内连续 7 天合上全部三个健身圆环，即可
+ 获得「迎接新年」限量版奖章。\nApple 官方中文名称：「
+ 迎接新年」限量版奖章\n奖章英文名：Ring in the New Year Cha
+ llenge\n可获得日期：2025-01-07 ~ 2025-01-31（日历采用开区间
+ ，截止 2025-02-01 不含）\nApple Watch 通知日：2024-12-28\n随奖
+ 章附赠信息贴纸：5 张\n英文原始说明：Let’s start 2025 off
+  right. Earn this award by closing all three rings for seven days in a row
+  in January.\n详情：https://projects.peterwunder.de/achievements/new_ye
+ ar_2025/\n本日历由独立开源项目生成，与 Apple Inc. 无关联
+ 、未获其授权或认可。奖章模型、纹理与贴纸版权归 Appl
+ e Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/new_year_2025/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20250214-3d0af690@apple-fitness-achievements
+DTSTAMP:20250214T000000Z
+DTSTART;VALUE=DATE:20250214
+DTEND;VALUE=DATE:20250215
+SUMMARY:心脏月挑战（限量版奖章）
+DESCRIPTION:2 月 14 日情人节当天合上锻炼圆环，即可获得心
+ 脏月挑战奖章。\n奖章英文名：Heart Month Challenge\n可获得
+ 日期：2025-02-14 ~ 2025-02-14（日历采用开区间，截止 2025-02-
+ 15 不含）\nApple Watch 通知日：2025-02-13\n随奖章附赠信息贴
+ 纸：4 张\n英文原始说明：Show your heart some love! Close your Ex
+ ercise ring this Valentine’s Day\, February 14\, to earn this award.\n
+ 详情：https://projects.peterwunder.de/achievements/heart_month_2025/\n
+ 本日历由独立开源项目生成，与 Apple Inc. 无关联、未获
+ 其授权或认可。奖章模型、纹理与贴纸版权归 Apple Inc. 
+ 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/heart_month_2025/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20250422-b3325d45@apple-fitness-achievements
+DTSTAMP:20250422T000000Z
+DTSTART;VALUE=DATE:20250422
+DTEND;VALUE=DATE:20250423
+SUMMARY:世界地球日挑战（限量版奖章）
+DESCRIPTION:4 月 22 日世界地球日，完成任意 30 分钟或以上
+ 的体能训练即可获得奖章。可用「体能训练」App 或任何
+ 写入「健康」的 App 记录。\n奖章英文名：Earth Day Challenge
+ \n可获得日期：2025-04-22 ~ 2025-04-22（日历采用开区间，截
+ 止 2025-04-23 不含）\nApple Watch 通知日：2025-04-21\n随奖章附
+ 赠信息贴纸：4 张\n英文原始说明：Get out there for Earth Day!
+  On April 22\, do any workout for 30 minutes or more to earn this award. R
+ ecord it with the Workout app or any app that adds to Health.\n详情：ht
+ tps://projects.peterwunder.de/achievements/earth_day_2025/\n本日历由
+ 独立开源项目生成，与 Apple Inc. 无关联、未获其授权或
+ 认可。奖章模型、纹理与贴纸版权归 Apple Inc. 所有；本
+ 项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/earth_day_2025/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20250424-053105de@apple-fitness-achievements
+DTSTAMP:20250424T000000Z
+DTSTART;VALUE=DATE:20250424
+DTEND;VALUE=DATE:20250425
+SUMMARY:全球合上圆环日（限量版奖章）
+DESCRIPTION:4 月 24 日当天合上全部三个健身圆环即可获得奖
+ 章。做一件自己喜欢的运动、挑战自我或尝试新项目，
+ 还可以用 #CloseYourRings 分享。\n奖章英文名：Global Close You
+ r Rings Day\n可获得日期：2025-04-24 ~ 2025-04-24（日历采用开
+ 区间，截止 2025-04-25 不含）\nApple Watch 通知日：2025-04-23\n
+ 随奖章附赠信息贴纸：11 张\n英文原始说明：On April 24\, e
+ arn this award by closing all three Activity rings. It’s a celebration o
+ f activity! So do something you love\, push yourself further\, or try some
+ thing new. Then share what you did on social with #CloseYourRings.\n详情
+ ：https://projects.peterwunder.de/achievements/close_your_rings_day_2025/
+ \n本日历由独立开源项目生成，与 Apple Inc. 无关联、未获
+ 其授权或认可。奖章模型、纹理与贴纸版权归 Apple Inc. 
+ 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/close_your_rings_day_2025/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20250604-864b27bf@apple-fitness-achievements
+DTSTAMP:20250604T000000Z
+DTSTART;VALUE=DATE:20250604
+DTEND;VALUE=DATE:20250605
+SUMMARY:全球跑步日挑战（限量版奖章）
+DESCRIPTION:6 月 4 日全球跑步日，记录一次跑步训练并达到
+ 至少 5 公里（3.1 英里）即可获得特别奖章。可用任何把
+ 训练写入「健康」的 App 记录。\n奖章英文名：Global Runnin
+ g Day Challenge\n可获得日期：2025-06-04 ~ 2025-06-04（日历采用
+ 开区间，截止 2025-06-05 不含）\nApple Watch 通知日：2025-06-0
+ 3\n随奖章附赠信息贴纸：4 张\n英文原始说明：Let’s run t
+ his one together. On June 4\, record a running workout and go at least 5K 
+ (3.1 mi) to earn this special badge. Record it with any app that adds work
+ outs to Health.\n详情：https://projects.peterwunder.de/achievements/run
+ ning_day_2025/\n本日历由独立开源项目生成，与 Apple Inc. 无
+ 关联、未获其授权或认可。奖章模型、纹理与贴纸版权
+ 归 Apple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/running_day_2025/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20250808-7f9415bc@apple-fitness-achievements
+DTSTAMP:20250808T000000Z
+DTSTART;VALUE=DATE:20250808
+DTEND;VALUE=DATE:20250809
+SUMMARY:全民健身日挑战（限量版奖章）
+DESCRIPTION:8 月 8 日全民健身日，完成任意 20 分钟或以上的
+ 体能训练即可获得奖章。可用「体能训练」App 或任何把
+ 训练写入「健康」的 App 记录。\nApple 官方中文名称：Appl
+ e Watch 健身记录挑战，庆祝全民健身日\n奖章英文名：Nati
+ onal Fitness Day Challenge\n可获得日期：2025-08-08 ~ 2025-08-08（
+ 日历采用开区间，截止 2025-08-09 不含）\nApple Watch 通知日
+ ：2025-08-07\n随奖章附赠信息贴纸：4 张\n英文原始说明：L
+ et’s get moving for National Fitness day! On August 8\, earn this award 
+ by doing any workout for at least 20 minutes. Record your time in the Work
+ out app or any app that adds workouts to Health.\n详情：https://project
+ s.peterwunder.de/achievements/china_fitness_day_2025/\n本日历由独立
+ 开源项目生成，与 Apple Inc. 无关联、未获其授权或认可
+ 。奖章模型、纹理与贴纸版权归 Apple Inc. 所有；本项目
+ 不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/china_fitness_day_2025/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20250824-846b36df@apple-fitness-achievements
+DTSTAMP:20250824T000000Z
+DTSTART;VALUE=DATE:20250824
+DTEND;VALUE=DATE:20250825
+SUMMARY:国家公园挑战（限量版奖章）
+DESCRIPTION:8 月 24 日，完成任意 20 分钟或以上的体能训练
+ 即可获得奖章。可用任何把训练写入「健康」的 App 记录
+ 。\n奖章英文名：National Parks Challenge\n可获得日期：2025-08
+ -24 ~ 2025-08-24（日历采用开区间，截止 2025-08-25 不含）\nAp
+ ple Watch 通知日：2025-08-23\n随奖章附赠信息贴纸：4 张\n英
+ 文原始说明：On August 24\, let’s celebrate the great outdoors and 
+ the world’s national parks. Earn this award by recording any workout of 
+ 20 minutes or more with any app that adds workouts to Health.\n详情：ht
+ tps://projects.peterwunder.de/achievements/national_parks_2025/\n本日历
+ 由独立开源项目生成，与 Apple Inc. 无关联、未获其授权
+ 或认可。奖章模型、纹理与贴纸版权归 Apple Inc. 所有；
+ 本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/national_parks_2025/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20251010-66923033@apple-fitness-achievements
+DTSTAMP:20251010T000000Z
+DTSTART;VALUE=DATE:20251010
+DTEND;VALUE=DATE:20251011
+SUMMARY:世界心理健康日挑战（限量版奖章）
+DESCRIPTION:10 月 10 日世界心理健康日，用任何写入「健康
+ 」的 App 记录 10 分钟正念或冥想即可获得奖章。\n奖章英
+ 文名：World Mental Health Day Challenge\n可获得日期：2025-10-10 ~
+  2025-10-10（日历采用开区间，截止 2025-10-11 不含）\nApple W
+ atch 通知日：2025-10-09\n随奖章附赠信息贴纸：4 张\n英文
+ 原始说明：On October 10th\, let’s take some time to appreciate all 
+ the ways we can care for ourselves and each other. Record 10 minutes of mi
+ ndfulness or meditation with any app that adds mindful minutes to Health t
+ o get this award.\n详情：https://projects.peterwunder.de/achievements/m
+ indful_month_2025/\n本日历由独立开源项目生成，与 Apple Inc. 
+ 无关联、未获其授权或认可。奖章模型、纹理与贴纸版
+ 权归 Apple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/mindful_month_2025/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20251111-84a6d19c@apple-fitness-achievements
+DTSTAMP:20251111T000000Z
+DTSTART;VALUE=DATE:20251111
+DTEND;VALUE=DATE:20251112
+SUMMARY:退伍军人节挑战（限量版奖章）
+DESCRIPTION:11 月 11 日退伍军人节，完成任意 11 分钟或以上
+ 的体能训练即可获得奖章。可用「体能训练」App 或任何
+ 把训练写入「健康」的 App 记录。\n奖章英文名：Veterans D
+ ay Challenge\n可获得日期：2025-11-11 ~ 2025-11-11（日历采用开
+ 区间，截止 2025-11-12 不含）\nApple Watch 通知日：2025-11-10\n
+ 随奖章附赠信息贴纸：4 张\n英文原始说明：Earn this award 
+ on November 11 by doing any workout for 11 minutes or more. Record your ti
+ me with the Workout app or any app that adds workouts to Health.\n详情
+ ：https://projects.peterwunder.de/achievements/veterans_day_2025/\n本日
+ 历由独立开源项目生成，与 Apple Inc. 无关联、未获其授
+ 权或认可。奖章模型、纹理与贴纸版权归 Apple Inc. 所有
+ ；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/veterans_day_2025/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20251221-1a9b21f0@apple-fitness-achievements
+DTSTAMP:20251221T000000Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:世界冥想日挑战（限量版奖章）
+DESCRIPTION:12 月 21 日世界冥想日，用「正念」App 或任何写
+ 入「健康」的 App 记录 5 分钟或以上的正念分钟数，即可
+ 获得特别奖章。\n奖章英文名：World Meditation Day Challenge\n
+ 可获得日期：2025-12-21 ~ 2025-12-21（日历采用开区间，截止
+  2025-12-22 不含）\nApple Watch 通知日：2025-12-20\n随奖章附赠
+ 信息贴纸：4 张\n英文原始说明：Time to celebrate World Meditat
+ ion Day! On December 21\, record five mindful minutes or more with the Min
+ dfulness app or any app that adds mindful minutes to Health to earn this s
+ pecial badge.\n详情：https://projects.peterwunder.de/achievements/medit
+ ation_day_2025/\n本日历由独立开源项目生成，与 Apple Inc. 无
+ 关联、未获其授权或认可。奖章模型、纹理与贴纸版权
+ 归 Apple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/meditation_day_2025/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20260107-748ad8f8@apple-fitness-achievements
+DTSTAMP:20260107T000000Z
+DTSTART;VALUE=DATE:20260107
+DTEND;VALUE=DATE:20260201
+SUMMARY:迎新年完美圆环挑战（限量版奖章）
+DESCRIPTION:在一月内连续 7 天合上全部三个健身圆环，即可
+ 获得「迎接新年」限量版奖章。\nApple 官方中文名称：「
+ 迎接新年」限量版奖章\n奖章英文名：Ring in the New Year Cha
+ llenge\n可获得日期：2026-01-07 ~ 2026-01-31（日历采用开区间
+ ，截止 2026-02-01 不含）\nApple Watch 通知日：2025-12-28\n随奖
+ 章附赠信息贴纸：5 张\n英文原始说明：Start the year strong 
+ and stay active! Earn this award by closing all three Activity rings for s
+ even days in a row in January.\n详情：https://projects.peterwunder.de/a
+ chievements/new_year_2026/\n本日历由独立开源项目生成，与 App
+ le Inc. 无关联、未获其授权或认可。奖章模型、纹理与贴
+ 纸版权归 Apple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/new_year_2026/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20260214-05b860b2@apple-fitness-achievements
+DTSTAMP:20260214T000000Z
+DTSTART;VALUE=DATE:20260214
+DTEND;VALUE=DATE:20260215
+SUMMARY:心脏月挑战（限量版奖章）
+DESCRIPTION:2 月 14 日情人节当天合上锻炼圆环，即可获得心
+ 脏月挑战奖章。\n奖章英文名：Heart Month Challenge\n可获得
+ 日期：2026-02-14 ~ 2026-02-14（日历采用开区间，截止 2026-02-
+ 15 不含）\nApple Watch 通知日：2026-02-13\n随奖章附赠信息贴
+ 纸：4 张\n英文原始说明：Close your exercise ring on Valentine’
+ s Day\, February 14\, to earn this award. Your heart will love you for it.
+ \n详情：https://projects.peterwunder.de/achievements/heart_month_2026/\
+ n本日历由独立开源项目生成，与 Apple Inc. 无关联、未获
+ 其授权或认可。奖章模型、纹理与贴纸版权归 Apple Inc. 
+ 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/heart_month_2026/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20260422-afde1c68@apple-fitness-achievements
+DTSTAMP:20260422T000000Z
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20260423
+SUMMARY:世界地球日挑战（限量版奖章）
+DESCRIPTION:4 月 22 日世界地球日，完成任意 30 分钟或以上
+ 的体能训练即可获得奖章。可用「体能训练」App 或任何
+ 把训练写入「健康」的 App 记录。\n奖章英文名：Earth Day 
+ Challenge\n可获得日期：2026-04-22 ~ 2026-04-22（日历采用开区
+ 间，截止 2026-04-23 不含）\nApple Watch 通知日：2026-04-21\n随
+ 奖章附赠信息贴纸：4 张\n英文原始说明：This Earth Day\, Ap
+ ril 22\, record any 30 minute workout with the Workout app or any app that
+  records workouts to Health to earn this award. The earth will think the w
+ orld of you.\n详情：https://projects.peterwunder.de/achievements/earth_
+ day_2026/\n本日历由独立开源项目生成，与 Apple Inc. 无关联
+ 、未获其授权或认可。奖章模型、纹理与贴纸版权归 Appl
+ e Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/earth_day_2026/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20260424-7de0f668@apple-fitness-achievements
+DTSTAMP:20260424T000000Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+SUMMARY:预计 · 全球合上圆环日（限量版奖章）
+DESCRIPTION:预计 4 月 24 日当天合上全部三个健身圆环即可
+ 获得奖章（依据历年 4 月 24 日惯例推定，具体门槛以 App
+ le 公告与「健身」App 内提示为准）。\n注意：预计 · 待 
+ Apple 公告确认。本条日期为项目按历年惯例默认推定（4 
+ 月 24 日），非 Apple 官方公告；以「健身」App 内提示为
+ 准。\n奖章英文名：Global Close Your Rings Day\n可获得日期：2
+ 026-04-24 ~ 2026-04-24（日历采用开区间，截止 2026-04-25 不含
+ ）\nApple Watch 通知日：2026-04-23\n英文原始说明：Project defa
+ ult (not an Apple announcement): expected 04-24 based on the historical da
+ te of Global Close Your Rings Day. Confirm in the Fitness app.\n详情：h
+ ttps://projects.peterwunder.de/achievements/\n本日历由独立开源项
+ 目生成，与 Apple Inc. 无关联、未获其授权或认可。奖章
+ 模型、纹理与贴纸版权归 Apple Inc. 所有；本项目不收录
+ 任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20260429-2fe3ca60@apple-fitness-achievements
+DTSTAMP:20260429T000000Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:国际舞蹈日挑战（限量版奖章）
+DESCRIPTION:4 月 29 日国际舞蹈日，记录 20 分钟或以上的舞
+ 蹈训练即可获得奖章。可用「体能训练」App 或任何把训
+ 练写入「健康」的 App。\n奖章英文名：International Dance Day
+  Challenge\n可获得日期：2026-04-29 ~ 2026-04-29（日历采用开区
+ 间，截止 2026-04-30 不含）\nApple Watch 通知日：2026-04-28\n随
+ 奖章附赠信息贴纸：4 张\n英文原始说明：Show off your dance
+  moves for International Dance Day. Earn this award by recording a Dance w
+ orkout of 20 minutes or more on April 29. Record it with the Workout app o
+ r any app that adds workouts to Health.\n详情：https://projects.peterwu
+ nder.de/achievements/dance_day_2026/\n本日历由独立开源项目生成
+ ，与 Apple Inc. 无关联、未获其授权或认可。奖章模型、
+ 纹理与贴纸版权归 Apple Inc. 所有；本项目不收录任何奖
+ 章图片。
+URL:https://projects.peterwunder.de/achievements/dance_day_2026/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20260603-e6ee4743@apple-fitness-achievements
+DTSTAMP:20260603T000000Z
+DTSTART;VALUE=DATE:20260603
+DTEND;VALUE=DATE:20260604
+SUMMARY:全球跑步日挑战（限量版奖章）
+DESCRIPTION:6 月 3 日全球跑步日，记录一次至少 5 公里（3.1 
+ 英里）的跑步训练即可获得奖章。可用「体能训练」App 
+ 或任何把训练写入「健康」的 App。\n奖章英文名：Global R
+ unning Day Challenge\n可获得日期：2026-06-03 ~ 2026-06-03（日历
+ 采用开区间，截止 2026-06-04 不含）\nApple Watch 通知日：202
+ 6-06-02\n随奖章附赠信息贴纸：4 张\n英文原始说明：On June
+  3\, the world runs as one. This Global Running Day\, record a running wor
+ kout of at least 5K (3.1 mi) to earn this award. Use the Workout app or an
+ y app that records workouts to Health.\n详情：https://projects.peterwun
+ der.de/achievements/running_day_2026/\n本日历由独立开源项目生
+ 成，与 Apple Inc. 无关联、未获其授权或认可。奖章模型
+ 、纹理与贴纸版权归 Apple Inc. 所有；本项目不收录任何
+ 奖章图片。
+URL:https://projects.peterwunder.de/achievements/running_day_2026/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20260621-e64b0403@apple-fitness-achievements
+DTSTAMP:20260621T000000Z
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+SUMMARY:国际瑜伽日挑战（限量版奖章）
+DESCRIPTION:6 月 21 日国际瑜伽日，完成 10 分钟或以上的瑜
+ 伽训练即可获得奖章。\n奖章英文名：International Day of Yog
+ a Challenge\n可获得日期：2026-06-21 ~ 2026-06-21（日历采用开
+ 区间，截止 2026-06-22 不含）\nApple Watch 通知日：2026-06-20\n
+ 随奖章附赠信息贴纸：4 张\n英文原始说明：Share your pract
+ ice with the planet on the International Day of Yoga. Record a yoga workou
+ t of 10 minutes or more on June 21 to earn this award.\n详情：https://p
+ rojects.peterwunder.de/achievements/yoga_day_2026/\n本日历由独立开
+ 源项目生成，与 Apple Inc. 无关联、未获其授权或认可。
+ 奖章模型、纹理与贴纸版权归 Apple Inc. 所有；本项目不
+ 收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/yoga_day_2026/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20260808-155c2ca2@apple-fitness-achievements
+DTSTAMP:20260808T000000Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:全民健身日挑战（限量版奖章）
+DESCRIPTION:8 月 8 日全民健身日，完成任意 20 分钟或以上的
+ 体能训练即可获得奖章。可用「体能训练」App 或任何把
+ 训练写入「健康」的 App 记录。\nApple 官方中文名称：Appl
+ e Watch 健身记录挑战，庆祝全民健身日\n奖章英文名：Nati
+ onal Fitness Day Challenge\n可获得日期：2026-08-08 ~ 2026-08-08（
+ 日历采用开区间，截止 2026-08-09 不含）\nApple Watch 通知日
+ ：2026-08-07\n随奖章附赠信息贴纸：4 张\n英文原始说明：E
+ arn this award by logging any workout of at least 20 minutes on August 8. 
+ Use the Workout app or any app that records workouts to Health.\n详情：
+ https://projects.peterwunder.de/achievements/china_fitness_day_2026/\n本
+ 日历由独立开源项目生成，与 Apple Inc. 无关联、未获其
+ 授权或认可。奖章模型、纹理与贴纸版权归 Apple Inc. 所
+ 有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/china_fitness_day_2026/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20260823-336e067e@apple-fitness-achievements
+DTSTAMP:20260823T000000Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:国家公园挑战（限量版奖章）
+DESCRIPTION:8 月 23 日，完成 20 分钟或以上的步行、跑步、
+ 徒步或轮椅推行训练即可获得奖章。\n奖章英文名：Nation
+ al Parks Challenge\n可获得日期：2026-08-23 ~ 2026-08-23（日历采
+ 用开区间，截止 2026-08-24 不含）\nApple Watch 通知日：2026-0
+ 8-22\n随奖章附赠信息贴纸：4 张\n英文原始说明：Earning th
+ is award is a walk in the park. Or a run. Or a hike. Or a wheelchair push.
+  Just record one of these workouts for 20 minutes or more on August 23.\n
+ 详情：https://projects.peterwunder.de/achievements/national_parks_2026/
+ \n本日历由独立开源项目生成，与 Apple Inc. 无关联、未获
+ 其授权或认可。奖章模型、纹理与贴纸版权归 Apple Inc. 
+ 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/national_parks_2026/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20261010-ad433b6c@apple-fitness-achievements
+DTSTAMP:20261010T000000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:日本体育节挑战（限量版奖章）
+DESCRIPTION:10 月 10 日日本体育节，完成任意 30 分钟或以上
+ 的体能训练即可获得奖章。\n奖章英文名：Health and Sports 
+ Day Challenge\n可获得日期：2026-10-10 ~ 2026-10-10（日历采用开
+ 区间，截止 2026-10-11 不含）\nApple Watch 通知日：2026-10-09\n
+ 随奖章附赠信息贴纸：3 张\n英文原始说明：Thousands of par
+ ticipants\, all on the same team. On October 10\, log any workout of at le
+ ast 30 minutes to earn this award.\n详情：https://projects.peterwunder.
+ de/achievements/japan_health_day_2026/\n本日历由独立开源项目生
+ 成，与 Apple Inc. 无关联、未获其授权或认可。奖章模型
+ 、纹理与贴纸版权归 Apple Inc. 所有；本项目不收录任何
+ 奖章图片。
+URL:https://projects.peterwunder.de/achievements/japan_health_day_2026/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20261010-a497a0fd@apple-fitness-achievements
+DTSTAMP:20261010T000000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:世界心理健康日挑战（限量版奖章）
+DESCRIPTION:10 月 10 日世界心理健康日，当天累计记录 10 分
+ 钟或以上的正念分钟数，或完成一次 5 分钟或以上的体
+ 能训练即可获得奖章。可用「正念」App 或任何写入「健
+ 康」的 App。（源站描述仅写「10 分钟冥想或体能训练」
+ ，5 分钟体能训练门槛依据 Apple 官方挑战规则补入。）\n
+ 奖章英文名：World Mental Health Day Challenge\n可获得日期：202
+ 6-10-10 ~ 2026-10-10（日历采用开区间，截止 2026-10-11 不含）
+ \nApple Watch 通知日：2026-10-09\n随奖章附赠信息贴纸：4 张\
+ n英文原始说明：Let’s all take a moment to be more in the moment. 
+ On October 10\, record a 10-minute meditation or workout to earn this awar
+ d. You can use the Mindfulness app or any app that adds data to Health.\n
+ 详情：https://projects.peterwunder.de/achievements/mindful_month_2026/\
+ n本日历由独立开源项目生成，与 Apple Inc. 无关联、未获
+ 其授权或认可。奖章模型、纹理与贴纸版权归 Apple Inc. 
+ 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/mindful_month_2026/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20261111-e6876f61@apple-fitness-achievements
+DTSTAMP:20261111T000000Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:退伍军人节挑战（限量版奖章）
+DESCRIPTION:11 月 11 日退伍军人节，完成任意 11 分钟或以上
+ 的体能训练即可获得奖章（部分地区 / 账号限定）。可
+ 用「体能训练」App 或任何把训练写入「健康」的 App 记
+ 录。\n奖章英文名：Veterans Day Challenge\n可获得日期：2026-1
+ 1-11 ~ 2026-11-11（日历采用开区间，截止 2026-11-12 不含）\nA
+ pple Watch 通知日：2026-11-10\n随奖章附赠信息贴纸：4 张\n
+ 英文原始说明：Earn this award on November 11 by doing any workout f
+ or 11 minutes or more. Record your time with the Workout app or any app th
+ at adds workouts to Health.\n详情：https://projects.peterwunder.de/achi
+ evements/veterans_day_2026/\n本日历由独立开源项目生成，与 Ap
+ ple Inc. 无关联、未获其授权或认可。奖章模型、纹理与
+ 贴纸版权归 Apple Inc. 所有；本项目不收录任何奖章图片
+ 。
+URL:https://projects.peterwunder.de/achievements/veterans_day_2026/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20261221-e54aea1d@apple-fitness-achievements
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:世界冥想日挑战（限量版奖章）
+DESCRIPTION:12 月 21 日世界冥想日，用「正念」App 或任何写
+ 入「健康」的 App 记录 5 分钟或以上的正念分钟数，即可
+ 获得特别奖章。\n奖章英文名：World Meditation Day Challenge\n
+ 可获得日期：2026-12-21 ~ 2026-12-21（日历采用开区间，截止
+  2026-12-22 不含）\nApple Watch 通知日：2026-12-20\n随奖章附赠
+ 信息贴纸：4 张\n英文原始说明：Take a few minutes for yourself
+  on World Meditation Day. On December 21\, record 5 mindful minutes or mor
+ e with the Mindfulness app or any app that adds mindful minutes to Health 
+ to earn this special badge.\n详情：https://projects.peterwunder.de/achi
+ evements/meditation_day_2026/\n本日历由独立开源项目生成，与 
+ Apple Inc. 无关联、未获其授权或认可。奖章模型、纹理与
+ 贴纸版权归 Apple Inc. 所有；本项目不收录任何奖章图片
+ 。
+URL:https://projects.peterwunder.de/achievements/meditation_day_2026/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20270107-25b91e76@apple-fitness-achievements
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270201
+SUMMARY:迎新年完美圆环挑战（限量版奖章）
+DESCRIPTION:在一月内连续 7 天合上全部三个健身圆环，即可
+ 获得「迎接新年」限量版奖章。最早 1 月 7 日可达成，
+ 最晚需在 1 月 31 日前完成这连续 7 天。\nApple 官方中文
+ 名称：「迎接新年」限量版奖章\n奖章英文名：Ring in the 
+ New Year Challenge\n可获得日期：2027-01-07 ~ 2027-01-31（日历采
+ 用开区间，截止 2027-02-01 不含）\nApple Watch 通知日：2026-1
+ 2-28\n随奖章附赠信息贴纸：5 张\n英文原始说明：Kick off 2
+ 027 right. Earn this award by closing all three Activity rings for seven d
+ ays in a row in January.\n详情：https://projects.peterwunder.de/achieve
+ ments/new_year_2027/\n本日历由独立开源项目生成，与 Apple Inc
+ . 无关联、未获其授权或认可。奖章模型、纹理与贴纸版
+ 权归 Apple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/new_year_2027/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20270424-a9eb2ed0@apple-fitness-achievements
+DTSTAMP:20270424T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:预计 · 全球合上圆环日（限量版奖章）
+DESCRIPTION:预计 4 月 24 日当天合上全部三个健身圆环即可
+ 获得奖章（依据历年 4 月 24 日惯例推定，具体门槛以 App
+ le 公告与「健身」App 内提示为准）。\n注意：预计 · 待 
+ Apple 公告确认。本条日期为项目按历年惯例默认推定（4 
+ 月 24 日），非 Apple 官方公告；以「健身」App 内提示为
+ 准。\n奖章英文名：Global Close Your Rings Day\n可获得日期：2
+ 027-04-24 ~ 2027-04-24（日历采用开区间，截止 2027-04-25 不含
+ ）\nApple Watch 通知日：2027-04-23\n英文原始说明：Project defa
+ ult (not an Apple announcement): expected 04-24 based on the historical da
+ te of Global Close Your Rings Day. Confirm in the Fitness app.\n详情：h
+ ttps://projects.peterwunder.de/achievements/\n本日历由独立开源项
+ 目生成，与 Apple Inc. 无关联、未获其授权或认可。奖章
+ 模型、纹理与贴纸版权归 Apple Inc. 所有；本项目不收录
+ 任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
