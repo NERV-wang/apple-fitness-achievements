@@ -1,0 +1,8 @@
+# ICS 必须严格保持 CRLF 行尾，禁止 Git / core.autocrlf 做任何换行转换。
+*.ics -text
+
+# 其余文本文件统一 LF（不影响 ICS 产物）
+*.js text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
