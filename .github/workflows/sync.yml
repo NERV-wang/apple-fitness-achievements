@@ -1,0 +1,47 @@
+name: Sync Achievements Calendar
+
+on:
+  schedule:
+    # 每天 UTC 00:30 = 北京时间 08:30
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-achievements-calendar
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+      with:
+          node-version: '20'
+
+      - name: Fetch source data
+        run: node scripts/sync.js
+
+      - name: Generate ICS
+        run: node generateAchievements.js
+
+      - name: Verify (RFC 5545 / RFC 7986 / idempotency)
+        run: node verify.js --dir .
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/*.json achievements.ics all.ics
+          if git diff --cached --quiet; then
+            echo "No calendar changes."
+            exit 0
+          fi
+          git commit -m "chore: sync achievements data and regenerate ICS"
+          git push
