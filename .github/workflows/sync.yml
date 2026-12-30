@@ -1,4 +1,4 @@
-  name: Sync Achievements Calendar
+name: Sync Achievements Calendar
 
 on:
   schedule:
@@ -22,7 +22,7 @@ jobs:
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
-      with:
+        with:
           node-version: '20'
 
       - name: Fetch source data
