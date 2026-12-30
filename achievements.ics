@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NERV-wang//Apple Fitness Achievements Calendar 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Apple 健身限量版奖章 · 未来挑战
+X-WR-CALDESC:仅收录当前及未来可获得的 Apple Watch 限量版奖
+ 章挑战，含提前准备日程。数据每日自动同步。
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:prep-20270107-e36890fa@apple-fitness-achievements
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:提前准备：迎新年完美圆环挑战
+DESCRIPTION:提前提醒：在一月内连续 7 天合上全部三个健身
+ 圆环，即可获得「迎接新年」限量版奖章。最早 1 月 7 
+ 日可达成，最晚需在 1 月 31 日前完成这连续 7 天。\n奖
+ 章可获得窗口：2027-01-07 ~ 2027-01-31。从今天起安排运动，
+ 别错过限量版奖章。\nApple Watch 通知日：2026-12-28\n详情：
+ https://projects.peterwunder.de/achievements/new_year_2027/\n本日历由
+ 独立开源项目生成，与 Apple Inc. 无关联、未获其授权或
+ 认可。奖章模型、纹理与贴纸版权归 Apple Inc. 所有；本
+ 项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/new_year_2027/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20270107-25b91e76@apple-fitness-achievements
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270201
+SUMMARY:迎新年完美圆环挑战（限量版奖章）
+DESCRIPTION:在一月内连续 7 天合上全部三个健身圆环，即可
+ 获得「迎接新年」限量版奖章。最早 1 月 7 日可达成，
+ 最晚需在 1 月 31 日前完成这连续 7 天。\nApple 官方中文
+ 名称：「迎接新年」限量版奖章\n奖章英文名：Ring in the 
+ New Year Challenge\n可获得日期：2027-01-07 ~ 2027-01-31（日历采
+ 用开区间，截止 2027-02-01 不含）\nApple Watch 通知日：2026-1
+ 2-28\n随奖章附赠信息贴纸：5 张\n英文原始说明：Kick off 2
+ 027 right. Earn this award by closing all three Activity rings for seven d
+ ays in a row in January.\n详情：https://projects.peterwunder.de/achieve
+ ments/new_year_2027/\n本日历由独立开源项目生成，与 Apple Inc
+ . 无关联、未获其授权或认可。奖章模型、纹理与贴纸版
+ 权归 Apple Inc. 所有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/new_year_2027/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prep-20270424-9e03941d@apple-fitness-achievements
+DTSTAMP:20270423T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:预计 · 提前准备：全球合上圆环日
+DESCRIPTION:提前提醒：预计 4 月 24 日当天合上全部三个健
+ 身圆环即可获得奖章（依据历年 4 月 24 日惯例推定，具
+ 体门槛以 Apple 公告与「健身」App 内提示为准）。\n注意
+ ：预计 · 待 Apple 公告确认，日期为项目默认推定，非 Ap
+ ple 官方公告。\n奖章可获得窗口：2027-04-24 ~ 2027-04-24。从
+ 今天起安排运动，别错过限量版奖章。\nApple Watch 通知日
+ ：2027-04-23\n详情：https://projects.peterwunder.de/achievements/\n本
+ 日历由独立开源项目生成，与 Apple Inc. 无关联、未获其
+ 授权或认可。奖章模型、纹理与贴纸版权归 Apple Inc. 所
+ 有；本项目不收录任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ach-20270424-a9eb2ed0@apple-fitness-achievements
+DTSTAMP:20270424T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:预计 · 全球合上圆环日（限量版奖章）
+DESCRIPTION:预计 4 月 24 日当天合上全部三个健身圆环即可
+ 获得奖章（依据历年 4 月 24 日惯例推定，具体门槛以 App
+ le 公告与「健身」App 内提示为准）。\n注意：预计 · 待 
+ Apple 公告确认。本条日期为项目按历年惯例默认推定（4 
+ 月 24 日），非 Apple 官方公告；以「健身」App 内提示为
+ 准。\n奖章英文名：Global Close Your Rings Day\n可获得日期：2
+ 027-04-24 ~ 2027-04-24（日历采用开区间，截止 2027-04-25 不含
+ ）\nApple Watch 通知日：2027-04-23\n英文原始说明：Project defa
+ ult (not an Apple announcement): expected 04-24 based on the historical da
+ te of Global Close Your Rings Day. Confirm in the Fitness app.\n详情：h
+ ttps://projects.peterwunder.de/achievements/\n本日历由独立开源项
+ 目生成，与 Apple Inc. 无关联、未获其授权或认可。奖章
+ 模型、纹理与贴纸版权归 Apple Inc. 所有；本项目不收录
+ 任何奖章图片。
+URL:https://projects.peterwunder.de/achievements/
+CATEGORIES:APPLE-FITNESS,LIMITED-EDITION
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
