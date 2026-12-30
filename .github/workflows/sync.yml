@@ -1,4 +1,4 @@
-name: Sync Achievements Calendar
+  name: Sync Achievements Calendar
 
 on:
   schedule:
